@@ -43828,5 +43828,177 @@
     "phone": "03 9735 7710",
     "email": "lilydalemcpharmacy@gmail.com",
     "checkedAt": "2026-10-30T22:51:49.335Z"
+  },
+  "641a7ac6-5b95-4f0e-a069-edd5700854b8": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:30.399Z"
+  },
+  "8b412690-497c-48ed-9fd8-3677d2484790": {
+    "matched": true,
+    "matchedOrgName": "Bucasia Pharmacy",
+    "score": 1,
+    "phone": "0749546655",
+    "email": "pharmacist@bucasiapharmacy.com.au",
+    "checkedAt": "2026-12-01T08:53:30.476Z"
+  },
+  "f4861927-f22d-418a-a2d8-7c37816b4c05": {
+    "matched": true,
+    "matchedOrgName": "Clinicare Pharmacy Alkimos",
+    "score": 1,
+    "phone": "0895631888",
+    "checkedAt": "2026-12-01T08:53:31.035Z"
+  },
+  "02a21da6-8c75-49be-92d9-68eb2d89fbc8": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:32.169Z"
+  },
+  "a4934dff-afbc-43fc-927a-9e5f06da17b1": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:32.722Z"
+  },
+  "bd4fcba4-c89e-43cf-af40-d6ca6a527758": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:34.375Z"
+  },
+  "7c040e47-11eb-46f4-9bca-cc4375fab0fc": {
+    "matched": true,
+    "matchedOrgName": "Family Care Chemist",
+    "score": 1,
+    "phone": "02 9649 2318",
+    "checkedAt": "2026-12-01T08:53:37.796Z"
+  },
+  "074ca445-b30a-4274-8d39-407b77bc8dbf": {
+    "matched": true,
+    "matchedOrgName": "Direct Chemist Outlet Newtown",
+    "score": 1,
+    "phone": "07 4632 3876",
+    "email": "newtown@discountdrugstores.com.au",
+    "checkedAt": "2026-12-01T08:53:39.373Z"
+  },
+  "87fc41d5-6290-450b-aa6e-3c6b0c489998": {
+    "matched": true,
+    "matchedOrgName": "Newtown Pharmacy",
+    "score": 1,
+    "phone": "02 9557 1506",
+    "email": "newtownpharmacy335@gmail.com",
+    "checkedAt": "2026-12-01T08:53:39.373Z"
+  },
+  "c34a4994-f757-48ae-925b-ce924af1de3a": {
+    "matched": true,
+    "matchedOrgName": "Midland Gate Pharmacy",
+    "score": 1,
+    "phone": "0892742344",
+    "email": "midgat@westnet.com.au",
+    "website": "https://www.midlandgatepharmacy.com.au/",
+    "checkedAt": "2026-12-01T08:53:39.717Z"
+  },
+  "c27c86ce-2644-4e34-b639-edd9db6a9648": {
+    "matched": true,
+    "matchedOrgName": "Fiveways Pharmacy Taringa",
+    "score": 1,
+    "phone": "07 3870 1066",
+    "email": "info@taringapharmacy.com.au",
+    "website": "http://www.taringapharmacy.com.au",
+    "checkedAt": "2026-12-01T08:53:40.199Z"
+  },
+  "9d28f57e-b850-4edd-9717-4347594da066": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:41.632Z"
+  },
+  "22d0f8ed-392e-4685-9548-a84bc2a316cc": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:41.867Z"
+  },
+  "7c2046de-515c-41a6-8570-d1c16f5374d6": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:42.750Z"
+  },
+  "09fe2dff-bd84-4c28-8fde-e097392599e0": {
+    "matched": true,
+    "matchedOrgName": "Priceline Pharmacy Grand Central",
+    "score": 1,
+    "phone": "07 4632 0722",
+    "email": "gc@pricelinetoowoomba.com.au",
+    "website": "https://www.priceline.com.au/store-locator/priceline-pharmacy-grand-central-toowoomba",
+    "checkedAt": "2026-12-01T08:53:43.374Z"
+  },
+  "090de16d-db94-4717-b399-6399b227be42": {
+    "matched": true,
+    "matchedOrgName": "Priceline Pharmacy Mosman",
+    "score": 1,
+    "phone": "0299696194",
+    "email": "pricelinemosman@gmail.com",
+    "website": "https://www.priceline.com.au/",
+    "checkedAt": "2026-12-01T08:53:44.871Z"
+  },
+  "5bbd42a6-a464-4607-867d-60e09b2f1638": {
+    "matched": true,
+    "matchedOrgName": "Priceline Pharmacy Ashfield",
+    "score": 1,
+    "phone": "02 9799 5934",
+    "email": "priceline274@hotmail.com",
+    "website": "www.priceline.com.au",
+    "checkedAt": "2026-12-01T08:53:47.365Z"
+  },
+  "26655d90-31b2-4c05-9ddd-57492893b86a": {
+    "matched": true,
+    "matchedOrgName": "Strathfield Boulevarde Pharmacy",
+    "score": 1,
+    "phone": "0297466024",
+    "email": "strathfield@directpharma.com.au",
+    "checkedAt": "2026-12-01T08:53:48.379Z"
+  },
+  "bc007d25-1963-4874-a913-e86b41523133": {
+    "matched": true,
+    "matchedOrgName": "Rebecca Baker Pharmacy",
+    "score": 1,
+    "phone": "0357942590",
+    "email": "rebeccabaker.pharmacy@alliancepharmacy.com.au",
+    "website": "https://www.rebeccabakerpharmacy.com.au/",
+    "checkedAt": "2026-12-01T08:53:48.697Z"
+  },
+  "59d30a74-f487-4942-aa8a-1deb20b9fa46": {
+    "matched": true,
+    "matchedOrgName": "TERRYWHITE CHEMMART CANNON HILL",
+    "score": 1,
+    "phone": "07 3132 7351",
+    "checkedAt": "2026-12-01T08:53:50.082Z"
+  },
+  "4e2723e6-20a5-496c-bc41-f0870dfde12d": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:51.007Z"
+  },
+  "cde61595-7e95-46ea-809e-1bd5f7c5b2e8": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:52.305Z"
+  },
+  "961adcc8-6554-4563-a998-a8408e017c5c": {
+    "matched": true,
+    "matchedOrgName": "Trigg Medical Pharmacy",
+    "score": 1,
+    "phone": "08 9447 7314",
+    "email": "triggmedicalpharmacy@gmail.com",
+    "checkedAt": "2026-12-01T08:53:52.754Z"
+  },
+  "ff992f17-d314-46b5-88c7-b345b4fc1a94": {
+    "matched": false,
+    "checkedAt": "2026-12-01T08:53:53.626Z"
+  },
+  "db5ac30d-0a37-4cde-bdbe-e28261924163": {
+    "matched": true,
+    "matchedOrgName": "Violet Town Pharmacy",
+    "score": 1,
+    "phone": "03 5798 1647",
+    "email": "vthealthandbeauty@gmail.com",
+    "checkedAt": "2026-12-01T08:53:54.320Z"
+  },
+  "1601e4bf-7aa3-4997-905d-1b4084e816ca": {
+    "matched": true,
+    "matchedOrgName": "Union Road Pharmacy",
+    "score": 1,
+    "phone": "0390004118",
+    "email": "unionroadpharmacy@gmail.com",
+    "website": "https://unionroadpharmacy.com.au",
+    "checkedAt": "2026-12-01T08:53:57.806Z"
   }
 }
