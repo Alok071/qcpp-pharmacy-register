@@ -3510,21 +3510,6 @@
     "certificateId": "46773f12-aecf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Balwyn Pharmacy and Post Office",
-    "tradingName": null,
-    "certificateNumber": "299",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BALWYN NORTH",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-03T00:00:00",
-    "expiryDate": "2026-12-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "1556240d-adcf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Bamaga Pharmacy",
     "tradingName": null,
     "certificateNumber": "6393",
@@ -3583,21 +3568,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "b197c366-accf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Bankstown Central Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "3876",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BANKSTOWN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-03T00:00:00",
-    "expiryDate": "2026-12-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "771846e7-adcf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Bankstown Discount Pharmacy",
@@ -13693,21 +13663,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "5e76fe0c-b2cf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Chemist Warehouse Airport West",
-    "tradingName": null,
-    "certificateNumber": "2818",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "AIRPORT WEST",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-03T00:00:00",
-    "expiryDate": "2026-12-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "8e797993-aecf-ed11-a7c7-00224818a1d1"
   },
   {
     "organisationName": "Chemist Warehouse Aitkenvale",
@@ -86173,6 +86128,54 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Balwyn Pharmacy and Post Office",
+    "tradingName": null,
+    "certificateNumber": "299",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BALWYN NORTH",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-03T00:00:00",
+    "expiryDate": "2026-12-03T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "1556240d-adcf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-02T15:31:19.154Z"
+  },
+  {
+    "organisationName": "Bankstown Central Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3876",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BANKSTOWN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-03T00:00:00",
+    "expiryDate": "2026-12-03T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "771846e7-adcf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-02T15:31:19.155Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Airport West",
+    "tradingName": null,
+    "certificateNumber": "2818",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "AIRPORT WEST",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-03T00:00:00",
+    "expiryDate": "2026-12-03T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8e797993-aecf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-02T15:31:19.155Z"
   },
   {
     "organisationName": "Amcal Doncaster",
