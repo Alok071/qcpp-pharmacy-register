@@ -38505,21 +38505,6 @@
     "certificateId": "e3f4c5e2-73da-4498-925d-214a7c137aed"
   },
   {
-    "organisationName": "HPS Pharmacies Gold Coast",
-    "tradingName": null,
-    "certificateNumber": "6512",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SOUTHPORT",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-04T00:00:00",
-    "expiryDate": "2026-12-04T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "df92b344-accf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "HPS Pharmacies Hobart",
     "tradingName": null,
     "certificateNumber": "5465",
@@ -86128,6 +86113,22 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "HPS Pharmacies Gold Coast",
+    "tradingName": null,
+    "certificateNumber": "6512",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SOUTHPORT",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-04T00:00:00",
+    "expiryDate": "2026-12-04T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "df92b344-accf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-03T20:07:07.048Z"
   },
   {
     "organisationName": "Balwyn Pharmacy and Post Office",
