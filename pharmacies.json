@@ -46335,21 +46335,6 @@
     "certificateId": "fca3604f-b4cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Metropol Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "5311",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CARINDALE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-06T00:00:00",
-    "expiryDate": "2026-12-06T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "6e377493-accf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Metung Pharmacy",
     "tradingName": null,
     "certificateNumber": "6327",
@@ -86113,6 +86098,22 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Metropol Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5311",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CARINDALE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-06T00:00:00",
+    "expiryDate": "2026-12-06T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "6e377493-accf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-05T01:37:28.050Z"
   },
   {
     "organisationName": "HPS Pharmacies Gold Coast",
