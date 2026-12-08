@@ -9002,21 +9002,6 @@
   {
     "organisationName": "Broadwater Pharmacy",
     "tradingName": null,
-    "certificateNumber": "2888",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BUSSELTON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-06T00:00:00",
-    "expiryDate": "2027-04-20T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "f61764ac-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Broadwater Pharmacy",
-    "tradingName": null,
     "certificateNumber": "769",
     "certifiedBy": "Pharmacy Guild of Australia",
     "city": "BIGGERA WATERS",
@@ -9028,6 +9013,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "d023701d-b5cf-ed11-a7c7-00224818a490"
+  },
+  {
+    "organisationName": "Broadwater Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2888",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BUSSELTON",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2024-11-06T00:00:00",
+    "expiryDate": "2027-04-20T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "f61764ac-b5cf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Broadway Express Discount Chemist",
@@ -46232,21 +46232,6 @@
   {
     "organisationName": "Merriwa Pharmacy",
     "tradingName": null,
-    "certificateNumber": "5313",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MERRIWA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2026-09-14T00:00:00",
-    "expiryDate": "2029-12-05T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "14097395-b2cf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Merriwa Pharmacy",
-    "tradingName": null,
     "certificateNumber": "2476",
     "certifiedBy": "Pharmacy Guild of Australia",
     "city": "MERRIWA",
@@ -46258,6 +46243,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6f797993-aecf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Merriwa Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5313",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MERRIWA",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-14T00:00:00",
+    "expiryDate": "2029-12-05T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "14097395-b2cf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Merrylands Late Night Pharmacy",
@@ -62672,21 +62672,6 @@
   {
     "organisationName": "Priceline Pharmacy Warwick",
     "tradingName": null,
-    "certificateNumber": "4348",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "WARWICK",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-10-15T00:00:00",
-    "expiryDate": "2028-11-13T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "d6df2fd5-b0cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Priceline Pharmacy Warwick",
-    "tradingName": null,
     "certificateNumber": "1346",
     "certifiedBy": "Pharmacy Guild of Australia",
     "city": "WARWICK",
@@ -62698,6 +62683,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "5a504b75-accf-ed11-a7c7-00224818a490"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Warwick",
+    "tradingName": null,
+    "certificateNumber": "4348",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "WARWICK",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2025-10-15T00:00:00",
+    "expiryDate": "2028-11-13T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d6df2fd5-b0cf-ed11-a7c7-00224818a490"
   },
   {
     "organisationName": "Priceline Pharmacy Watergardens",
