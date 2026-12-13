@@ -11625,21 +11625,6 @@
     "certificateId": "f1126945-aecf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Caulfield Park Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "2932",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CAULFIELD NORTH",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-14T00:00:00",
-    "expiryDate": "2026-12-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "9d90c440-b1cf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Caversham 7 Day Pharmacy",
     "tradingName": null,
     "certificateNumber": "6420",
@@ -27103,21 +27088,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "d924ea26-7615-41bd-8720-92b5627cd66e"
-  },
-  {
-    "organisationName": "Direct Chemist Outlet Alfredton",
-    "tradingName": null,
-    "certificateNumber": "6739",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "ALFREDTON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-14T00:00:00",
-    "expiryDate": "2026-12-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b81197b0-819a-4c81-b054-d01699230e2a"
   },
   {
     "organisationName": "Direct Chemist Outlet Arncliffe",
@@ -86098,6 +86068,38 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Caulfield Park Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2932",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CAULFIELD NORTH",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-14T00:00:00",
+    "expiryDate": "2026-12-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9d90c440-b1cf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-13T07:55:14.350Z"
+  },
+  {
+    "organisationName": "Direct Chemist Outlet Alfredton",
+    "tradingName": null,
+    "certificateNumber": "6739",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "ALFREDTON",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-14T00:00:00",
+    "expiryDate": "2026-12-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b81197b0-819a-4c81-b054-d01699230e2a",
+    "delistedAt": "2026-12-13T07:55:14.351Z"
   },
   {
     "organisationName": "Metropol Pharmacy",
