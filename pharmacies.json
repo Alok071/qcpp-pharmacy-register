@@ -78885,21 +78885,6 @@
     "certificateId": "eddf9100-2066-4df8-b79b-8451262c84cc"
   },
   {
-    "organisationName": "The Sands Centre Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "5696",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "COOLOOLA COVE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-16T00:00:00",
-    "expiryDate": "2026-12-16T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "7f12b348-b4cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "The Specialist Centre Pharmacy",
     "tradingName": null,
     "certificateNumber": "657",
@@ -86068,6 +86053,22 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "The Sands Centre Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5696",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COOLOOLA COVE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-16T00:00:00",
+    "expiryDate": "2026-12-16T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "7f12b348-b4cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-15T14:36:17.157Z"
   },
   {
     "organisationName": "Caulfield Park Pharmacy",
