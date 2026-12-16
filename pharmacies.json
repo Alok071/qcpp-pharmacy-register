@@ -56625,21 +56625,6 @@
     "certificateId": "4267e9c2-7740-401e-b4bb-f39275c2a14f"
   },
   {
-    "organisationName": "Portarlington Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "218",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PORTARLINGTON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-09-17T00:00:00",
-    "expiryDate": "2026-12-17T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "c202c629-afcf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "Portland Amcal Pharmacy",
     "tradingName": null,
     "certificateNumber": "513",
@@ -86053,6 +86038,22 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Portarlington Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "218",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PORTARLINGTON",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-09-17T00:00:00",
+    "expiryDate": "2026-12-17T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "c202c629-afcf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-16T08:55:52.251Z"
   },
   {
     "organisationName": "The Sands Centre Pharmacy",
