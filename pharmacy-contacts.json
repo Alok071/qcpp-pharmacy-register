@@ -44000,5 +44000,155 @@
     "email": "unionroadpharmacy@gmail.com",
     "website": "https://unionroadpharmacy.com.au",
     "checkedAt": "2026-12-01T08:53:57.806Z"
+  },
+  "9bddfea8-ed78-4ce5-9ad1-3610e04d3a52": {
+    "matched": true,
+    "matchedOrgName": "Albany Community Pharmacy 777",
+    "score": 1,
+    "phone": "0898411532",
+    "email": "albany@pharmacy777.com.au",
+    "checkedAt": "2026-12-22T23:43:44.739Z"
+  },
+  "3f177b17-da61-426f-8a58-5f82df4991f9": {
+    "matched": true,
+    "matchedOrgName": "CHEMIST WAREHOUSE WESTFIELD CARINDALE",
+    "score": 1,
+    "phone": "0721434400",
+    "email": "westfield.carindale@chemistwarehouse.com.au",
+    "checkedAt": "2026-12-22T23:43:44.974Z"
+  },
+  "72d920c6-b4be-4d42-8caf-5165b6e6a384": {
+    "matched": true,
+    "matchedOrgName": "CAREMORE BOX HILL PHARMACY",
+    "score": 1,
+    "phone": "03 9191 3955",
+    "checkedAt": "2026-12-22T23:43:47.021Z"
+  },
+  "75e63c34-edf1-4742-8b43-4d735447b926": {
+    "matched": true,
+    "matchedOrgName": "Complete Care Pharmacy Burnie",
+    "score": 1,
+    "phone": "03 6431 1233",
+    "checkedAt": "2026-12-22T23:43:47.526Z"
+  },
+  "d184e405-f39d-4b27-a9e5-5c3e30ddeda3": {
+    "matched": true,
+    "matchedOrgName": "Coldstream Pharmacy",
+    "score": 1,
+    "phone": "0397390867",
+    "checkedAt": "2026-12-22T23:43:48.396Z"
+  },
+  "71bff4b5-030e-4509-a71f-b0a59be3345c": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:43:49.190Z"
+  },
+  "3900a76a-1024-49ad-8582-e3bae39eeaf1": {
+    "matched": true,
+    "matchedOrgName": "Humphries rd pharmacy",
+    "score": 0.9,
+    "phone": "0397088643",
+    "email": "hrpharmacy265@gmail.com",
+    "checkedAt": "2026-12-22T23:43:49.190Z"
+  },
+  "8ffca4f7-26f1-40d6-a4bb-4f5f1a83806c": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:43:49.523Z"
+  },
+  "c8b00c0f-2a9b-48c5-ad32-437664c67f83": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:43:50.696Z"
+  },
+  "8b5ee7e1-ba31-4147-846b-16b4c25628f3": {
+    "matched": true,
+    "matchedOrgName": "Keilor Downs Caring Chemist",
+    "score": 1,
+    "phone": "03 9367 6133",
+    "email": "keilordowns.caringchemist@nunet.com.au",
+    "checkedAt": "2026-12-22T23:43:51.570Z"
+  },
+  "0c760c96-e1fb-4f01-9150-6e7d5527653a": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:43:52.850Z"
+  },
+  "48b05221-7b5c-42d2-967f-f39c7c7a9278": {
+    "matched": true,
+    "matchedOrgName": "Manly Corso Pharmacy",
+    "score": 1,
+    "phone": "0299772095",
+    "email": "dispensary@manlypharmacy.com.au",
+    "website": "https://www.manlypharmacy.com.au/",
+    "checkedAt": "2026-12-22T23:43:53.507Z"
+  },
+  "5aa374ed-f497-4cbd-97b2-9179cb4842e4": {
+    "matched": true,
+    "matchedOrgName": "Norseman Gold Pharmacy",
+    "score": 1,
+    "phone": "08 9039 0205",
+    "email": "norseman.gold.pharmacy@gmail.com",
+    "checkedAt": "2026-12-22T23:43:55.913Z"
+  },
+  "73f2a756-4ce7-43a8-9530-ba54cf49537b": {
+    "matched": true,
+    "matchedOrgName": "Newport Pharmacy",
+    "score": 0.88,
+    "phone": "02 9999 1553",
+    "email": "newportbeachpharmacy@gmail.com",
+    "checkedAt": "2026-12-22T23:43:57.011Z"
+  },
+  "5e6e1cf4-e855-47dd-9084-173d5cf61b4e": {
+    "matched": true,
+    "matchedOrgName": "Salisbury Plain Discount Pharmacy",
+    "score": 0.9,
+    "phone": "08 8182 3976",
+    "email": "salisburyplainpharmacy@live.com.au",
+    "checkedAt": "2026-12-22T23:43:59.798Z"
+  },
+  "af53fadf-48d7-4ce2-90d2-a4a3d9c40bae": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:43:59.840Z"
+  },
+  "d1262ef3-efa5-4d5b-93b5-58bd0d3c656a": {
+    "matched": true,
+    "matchedOrgName": "Shire Compounding Chemist",
+    "score": 1,
+    "phone": "0295401044",
+    "checkedAt": "2026-12-22T23:43:59.963Z"
+  },
+  "d2d8aca9-ade2-4885-8d1e-adeca1e4b05b": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:44:02.224Z"
+  },
+  "3a9aff1f-4a06-4d76-8391-7f0a77d6e84b": {
+    "matched": true,
+    "matchedOrgName": "TerryWhite Chemmart Maple Street Cooroy",
+    "score": 0.9,
+    "phone": "07 5447 6028",
+    "email": "cooroy@livelifepharmacy.com",
+    "website": "http://www.livelifepharmacy.com/pharmacies/livelife-pharmacy-cooroy/",
+    "checkedAt": "2026-12-22T23:44:02.515Z"
+  },
+  "713c0e3a-48b5-4872-a1f2-5865d282835f": {
+    "matched": true,
+    "matchedOrgName": "United Chemists Tennant Creek",
+    "score": 1,
+    "phone": "0889622616",
+    "email": "tennantcreek@udc.net.au",
+    "checkedAt": "2026-12-22T23:44:02.852Z"
+  },
+  "8f4187e2-108c-4a85-9ff2-9cc3664273ed": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:44:04.425Z"
+  },
+  "abe82441-7776-41c0-ac7d-fdf48cd0c81b": {
+    "matched": false,
+    "checkedAt": "2026-12-22T23:44:04.685Z"
+  },
+  "03c20f7e-bc92-4c5c-ad22-8d0a8065723c": {
+    "matched": true,
+    "matchedOrgName": "Your Discount Chemist Sovereign Hills",
+    "score": 1,
+    "phone": "0255045700",
+    "email": "sovhills@kp.com.au",
+    "checkedAt": "2026-12-22T23:44:04.691Z"
   }
 }

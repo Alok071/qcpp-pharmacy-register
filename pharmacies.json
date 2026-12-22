@@ -367,8 +367,8 @@
     "city": "HAWTHORN",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-09-25T00:00:00",
-    "expiryDate": "2026-12-25T00:00:00",
+    "currentCertificationDate": "2026-09-25T00:00:00",
+    "expiryDate": "2029-12-24T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -598,6 +598,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "93f57a9f-abcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Albany Community Pharmacy 777",
+    "tradingName": null,
+    "certificateNumber": "3899",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "ALBANY",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-29T00:00:00",
+    "expiryDate": "2029-11-05T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9bddfea8-ed78-4ce5-9ad1-3610e04d3a52"
   },
   {
     "organisationName": "Albany Creek Discount Chemist",
@@ -3510,6 +3525,21 @@
     "certificateId": "46773f12-aecf-ed11-a7c7-00224818ac1c"
   },
   {
+    "organisationName": "Balwyn Pharmacy and Post Office",
+    "tradingName": null,
+    "certificateNumber": "299",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BALWYN NORTH",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-03T00:00:00",
+    "expiryDate": "2029-11-18T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "1556240d-adcf-ed11-a7c7-00224818a490"
+  },
+  {
     "organisationName": "Bamaga Pharmacy",
     "tradingName": null,
     "certificateNumber": "6393",
@@ -3568,6 +3598,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "b197c366-accf-ed11-a7c7-6045bd3d5090"
+  },
+  {
+    "organisationName": "Bankstown Central Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3876",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BANKSTOWN",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-03T00:00:00",
+    "expiryDate": "2029-12-20T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "771846e7-adcf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Bankstown Discount Pharmacy",
@@ -3908,7 +3953,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-10-24T00:00:00",
-    "expiryDate": "2027-04-18T00:00:00",
+    "expiryDate": "2027-05-28T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -4515,21 +4560,6 @@
     "certificateId": "e0cd703f-aecf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Beldon Amcal Chemist",
-    "tradingName": null,
-    "certificateNumber": "2000",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BELDON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-06T00:00:00",
-    "expiryDate": "2027-01-17T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "c47a9f02-adcf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Belgian Gardens Pharmacy",
     "tradingName": null,
     "certificateNumber": "1215",
@@ -4828,21 +4858,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "1bd17f44-b5cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Benowa Village Chempro Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6430",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "AUSTRAL",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-31T00:00:00",
-    "expiryDate": "2027-02-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "c092b344-accf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Ben's Health Phamacy Emmaville",
@@ -5243,7 +5258,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-19T00:00:00",
-    "expiryDate": "2027-03-14T00:00:00",
+    "expiryDate": "2027-05-18T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -5263,21 +5278,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "cd3f3de8-e157-44e5-aaf7-f3855346991c"
-  },
-  {
-    "organisationName": "Beverley Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4018",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BEVERLEY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-16T00:00:00",
-    "expiryDate": "2027-01-21T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "ad1b1e0a-117d-4695-8646-ed30201d8dc8"
   },
   {
     "organisationName": "Beverly Hills Family Chemist",
@@ -5713,21 +5713,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "27ad5a27-1bed-49ab-a4c9-484eb94b880d"
-  },
-  {
-    "organisationName": "Blairgowrie Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "2502",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BLAIRGOWRIE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-25T00:00:00",
-    "expiryDate": "2027-01-11T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "3d68ac6b-b5cf-ed11-a7c7-00224818a1d1"
   },
   {
     "organisationName": "Blakes Pharmacy",
@@ -6735,21 +6720,6 @@
     "certificateId": "201685fb-b3cf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Blooms the Chemist Kiama",
-    "tradingName": null,
-    "certificateNumber": "1478",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "KIAMA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-12T00:00:00",
-    "expiryDate": "2027-01-26T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "a8772ab1-b3cf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "Blooms The Chemist Kingaroy",
     "tradingName": null,
     "certificateNumber": "4447",
@@ -6817,8 +6787,8 @@
     "city": "PALM BEACH",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-09-26T00:00:00",
-    "expiryDate": "2026-12-26T00:00:00",
+    "currentCertificationDate": "2026-09-26T00:00:00",
+    "expiryDate": "2029-10-24T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -6958,36 +6928,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "ea087395-b2cf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Blooms the Chemist Mudgee",
-    "tradingName": null,
-    "certificateNumber": "1277",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MUDGEE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-01-13T00:00:00",
-    "expiryDate": "2027-02-21T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "cede38db-b0cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Blooms the Chemist Mudgee Southside",
-    "tradingName": null,
-    "certificateNumber": "5462",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MUDGEE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-01-13T00:00:00",
-    "expiryDate": "2027-02-21T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "8d532faa-abcf-ed11-a7c7-00224818a490"
   },
   {
     "organisationName": "Blooms The Chemist Muswellbrook",
@@ -7537,8 +7477,8 @@
     "city": "ELANORA",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-09-26T00:00:00",
-    "expiryDate": "2026-12-26T00:00:00",
+    "currentCertificationDate": "2026-09-26T00:00:00",
+    "expiryDate": "2029-10-24T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -9075,21 +9015,6 @@
     "certificateId": "e5a8be53-b88e-43e3-b697-1dfabad9e288"
   },
   {
-    "organisationName": "Brookton Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6397",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BROOKTON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-10T00:00:00",
-    "expiryDate": "2027-01-21T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "f9b18ea3-903e-4593-a291-dd8b8434d69c"
-  },
-  {
     "organisationName": "Brunswick Family Pharmacy",
     "tradingName": null,
     "certificateNumber": "5760",
@@ -10140,21 +10065,6 @@
     "certificateId": "49431e83-b3cf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Campbelltown Medical Centre Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4048",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CAMPBELLTOWN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-24T00:00:00",
-    "expiryDate": "2027-01-18T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "fe11f635-b4cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Camperdown HealthSave Pharmacy",
     "tradingName": null,
     "certificateNumber": "2514",
@@ -10243,21 +10153,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "d063bdc1-b2cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Canley Heights Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4453",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CANLEY HEIGHTS",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-21T00:00:00",
-    "expiryDate": "2027-01-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "6bfc4469-afcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Canley Vale Pharmacy",
@@ -10965,19 +10860,19 @@
     "certificateId": "68a8ecd9-b3cf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "CareFirst Pharmacy",
+    "organisationName": "Caremore Box Hill Pharmacy",
     "tradingName": null,
-    "certificateNumber": "881",
+    "certificateNumber": "6443",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CASTLE HILL",
+    "city": "BOX HILL",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-12-16T00:00:00",
-    "expiryDate": "2027-01-25T00:00:00",
+    "currentCertificationDate": "2026-11-19T00:00:00",
+    "expiryDate": "2029-11-19T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
-    "certificateId": "0fa78b8d-b5cf-ed11-a7c7-6045bd3d5090"
+    "certificateId": "72d920c6-b4be-4d42-8caf-5165b6e6a384"
   },
   {
     "organisationName": "Caremore Mortlake Pharmacy",
@@ -11113,6 +11008,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "646526fd-b848-4e2a-acc7-9096bc6610fe"
+  },
+  {
+    "organisationName": "Caring Pharmacy Rivervale",
+    "tradingName": null,
+    "certificateNumber": "1637",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "RIVERVALE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-05-30T00:00:00",
+    "expiryDate": "2029-08-29T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9dfc4469-afcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Caring Pharmacy Yangebup",
@@ -11325,21 +11235,6 @@
     "certificateId": "22543f77-adcf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Carrum Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "1885",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CARRUM",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-15T00:00:00",
-    "expiryDate": "2027-02-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "3f7a7993-aecf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "Carruthers Pharmacy",
     "tradingName": null,
     "certificateNumber": "4114",
@@ -11520,21 +11415,6 @@
     "certificateId": "6cba2033-b0cf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Casuarina Health and Lifestyle Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6440",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CASUARINA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-16T00:00:00",
-    "expiryDate": "2027-01-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "35217f1f-f9ce-442f-8d9c-5effc5fff647"
-  },
-  {
     "organisationName": "Casula Centre Pharmacy",
     "tradingName": null,
     "certificateNumber": "4496",
@@ -11625,6 +11505,21 @@
     "certificateId": "f1126945-aecf-ed11-a7c7-00224818a1d1"
   },
   {
+    "organisationName": "Caulfield Park Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2932",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CAULFIELD NORTH",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-14T00:00:00",
+    "expiryDate": "2029-12-05T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9d90c440-b1cf-ed11-a7c7-00224818a490"
+  },
+  {
     "organisationName": "Caversham 7 Day Pharmacy",
     "tradingName": null,
     "certificateNumber": "6420",
@@ -11698,21 +11593,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "f08874d8-8f32-4e22-973f-77f93964b959"
-  },
-  {
-    "organisationName": "Centennial Plaza Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4329",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SYDNEY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-02T00:00:00",
-    "expiryDate": "2027-02-02T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "181a99b1-b520-4a87-8d96-fec479f0f292"
   },
   {
     "organisationName": "Centercare Pharmacy",
@@ -12463,21 +12343,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "15bfde9e-b0cf-ed11-a7c7-00224818a1d1"
-  },
-  {
-    "organisationName": "Chemist Discount Centre Cardiff",
-    "tradingName": null,
-    "certificateNumber": "178",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CARDIFF",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-22T00:00:00",
-    "expiryDate": "2027-03-01T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "dc7a9f02-adcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Chemist Discount Centre Churchill",
@@ -13650,6 +13515,21 @@
     "certificateId": "5e76fe0c-b2cf-ed11-a7c7-00224818ac1c"
   },
   {
+    "organisationName": "Chemist Warehouse Airport West",
+    "tradingName": null,
+    "certificateNumber": "2818",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "AIRPORT WEST",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-03T00:00:00",
+    "expiryDate": "2029-11-18T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8e797993-aecf-ed11-a7c7-00224818a1d1"
+  },
+  {
     "organisationName": "Chemist Warehouse Aitkenvale",
     "tradingName": null,
     "certificateNumber": "7087",
@@ -14203,21 +14083,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "c4c0f517-accf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Chemist Warehouse Belconnen Markets - Ibbott Lane",
-    "tradingName": null,
-    "certificateNumber": "6720",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BELCONNEN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-16T00:00:00",
-    "expiryDate": "2027-03-09T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "a8b8e703-b0cf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Chemist Warehouse Belmore",
@@ -17370,21 +17235,6 @@
     "certificateId": "7b0b7976-4955-4813-b4b1-ca6e572c1deb"
   },
   {
-    "organisationName": "Chemist Warehouse Hornsby",
-    "tradingName": null,
-    "certificateNumber": "6015",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "HORNSBY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-05T00:00:00",
-    "expiryDate": "2027-01-05T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "66de2df3-aecf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Chemist Warehouse Hurstville",
     "tradingName": null,
     "certificateNumber": "5250",
@@ -18983,7 +18833,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-12-07T00:00:00",
-    "expiryDate": "2027-04-18T00:00:00",
+    "expiryDate": "2027-05-10T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -19093,21 +18943,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "d7e446e2-b2cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Chemist Warehouse Neutral Bay",
-    "tradingName": null,
-    "certificateNumber": "5790",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NEUTRAL BAY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-01T00:00:00",
-    "expiryDate": "2027-02-07T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "d2e97361-be6d-448c-a2cb-9fb88fb8c2dc"
   },
   {
     "organisationName": "Chemist Warehouse New Town Plaza",
@@ -19710,21 +19545,6 @@
     "certificateId": "af73b058-b1cf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Chemist Warehouse Pennant Hills",
-    "tradingName": null,
-    "certificateNumber": "3460",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PENNANT HILLS",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-11T00:00:00",
-    "expiryDate": "2027-01-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "1fa318b3-3604-4986-985d-ba81416b3f5d"
-  },
-  {
     "organisationName": "Chemist Warehouse Penrith Central",
     "tradingName": null,
     "certificateNumber": "6207",
@@ -19873,21 +19693,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "bcf0d407-0414-4be6-bf79-2206f3e846dc"
-  },
-  {
-    "organisationName": "Chemist Warehouse Port Adelaide",
-    "tradingName": null,
-    "certificateNumber": "1180",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PORT ADELAIDE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-30T00:00:00",
-    "expiryDate": "2027-01-12T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "508160e4-afcf-ed11-a7c7-00224818a1d1"
   },
   {
     "organisationName": "Chemist Warehouse Port Central Shopping Centre",
@@ -21225,21 +21030,6 @@
     "certificateId": "dbae01c9-21cd-4143-9c84-daa71768a062"
   },
   {
-    "organisationName": "Chemist Warehouse Thomastown",
-    "tradingName": null,
-    "certificateNumber": "4891",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "THOMASTOWN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-17T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "d804f1f6-aafb-4230-9702-127465bd18bb"
-  },
-  {
     "organisationName": "Chemist Warehouse Tingalpa",
     "tradingName": null,
     "certificateNumber": "5596",
@@ -21583,6 +21373,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "0fdb3b2d-b2cf-ed11-a7c7-6045bd3d5090"
+  },
+  {
+    "organisationName": "Chemist Warehouse Westfield Carindale",
+    "tradingName": null,
+    "certificateNumber": "7126",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CARINDALE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-10-13T00:00:00",
+    "expiryDate": "2029-10-13T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3f177b17-da61-426f-8a58-5f82df4991f9"
   },
   {
     "organisationName": "Chemist Warehouse Westfield Fountain Gate",
@@ -23490,21 +23295,6 @@
     "certificateId": "89b56663-b5cf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Citymed Compounding Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4570",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SYDNEY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-14T00:00:00",
-    "expiryDate": "2027-01-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "df6e00ab-b28f-4c5f-bbd0-305d5fe72616"
-  },
-  {
     "organisationName": "Civic Fair Pharmacy",
     "tradingName": null,
     "certificateNumber": "1701",
@@ -23895,21 +23685,6 @@
     "certificateId": "a745f0a1-b5cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Clinicare Pharmacy Quairading",
-    "tradingName": null,
-    "certificateNumber": "3207",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "QUAIRADING",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-15T00:00:00",
-    "expiryDate": "2027-01-21T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "0f56a531-8b4e-40d8-bff1-4022fb68c984"
-  },
-  {
     "organisationName": "Clinicare Pharmacy Victoria Park",
     "tradingName": null,
     "certificateNumber": "67",
@@ -24270,6 +24045,21 @@
     "certificateId": "bcea32d8-adcf-ed11-a7c7-6045bd3d5090"
   },
   {
+    "organisationName": "Coldstream Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6466",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COLDSTREAM",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-13T00:00:00",
+    "expiryDate": "2029-02-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d184e405-f39d-4b27-a9e5-5c3e30ddeda3"
+  },
+  {
     "organisationName": "Coleraine Pharmacy",
     "tradingName": null,
     "certificateNumber": "3454",
@@ -24600,6 +24390,21 @@
     "certificateId": "46deb1bb-b4cf-ed11-a7c7-00224818a490"
   },
   {
+    "organisationName": "Complete Care Pharmacy Burnie",
+    "tradingName": null,
+    "certificateNumber": "211",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BURNIE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-21T00:00:00",
+    "expiryDate": "2029-08-05T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "75e63c34-edf1-4742-8b43-4d735447b926"
+  },
+  {
     "organisationName": "Complete Care Pharmacy Drive Thru Bellambi",
     "tradingName": null,
     "certificateNumber": "1224",
@@ -24673,6 +24478,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "b3878c6f-02cc-4dae-92f2-d5ab1878ab8e"
+  },
+  {
+    "organisationName": "Complete Care Pharmacy Swan Hill",
+    "tradingName": null,
+    "certificateNumber": "4550",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SWAN HILL",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2025-05-15T00:00:00",
+    "expiryDate": "2027-10-06T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "e7c3b8f2-f893-49fa-ae44-2fb34ce8d7a4"
   },
   {
     "organisationName": "Complete Care South Hobart",
@@ -25140,21 +24960,6 @@
     "certificateId": "e2015ce2-b3cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Copper Coast Pharmacists Advice",
-    "tradingName": null,
-    "certificateNumber": "5764",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "KADINA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-07T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b41dc223-5cc9-4266-b093-3202fe398116"
-  },
-  {
     "organisationName": "Coraki Pharmacy",
     "tradingName": null,
     "certificateNumber": "5117",
@@ -25545,21 +25350,6 @@
     "certificateId": "d2c9e909-b0cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Cremorne Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4438",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MOSMAN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-22T00:00:00",
-    "expiryDate": "2027-03-02T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "9219a2ef-b2cf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "Cremorne Town Centre Pharmacy",
     "tradingName": null,
     "certificateNumber": "1762",
@@ -25703,7 +25493,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-14T00:00:00",
-    "expiryDate": "2027-03-14T00:00:00",
+    "expiryDate": "2027-05-18T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -26490,21 +26280,6 @@
     "certificateId": "5690c440-b1cf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Dayboro Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "3877",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "DAYBORO",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-15T00:00:00",
-    "expiryDate": "2027-01-20T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "e9a4f846-b1cf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "DCO Hampton Park Central",
     "tradingName": null,
     "certificateNumber": "3524",
@@ -26788,21 +26563,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "f8cdf830-7495-43a3-bcf7-f61460050c4f"
-  },
-  {
-    "organisationName": "Denny Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "2769",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BEECROFT",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-17T00:00:00",
-    "expiryDate": "2027-01-25T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "61c3ce79-e866-4384-9307-48ca0b5f2125"
   },
   {
     "organisationName": "Derby Street Pharmacy",
@@ -28500,6 +28260,21 @@
     "certificateId": "6db38f23-2b27-421e-b4b3-d4211e195b31"
   },
   {
+    "organisationName": "Direct Chemist Outlet Revesby",
+    "tradingName": null,
+    "certificateNumber": "2532",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "REVESBY",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2024-11-06T00:00:00",
+    "expiryDate": "2027-04-04T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5ec92d82-b2cf-ed11-a7c7-00224818ac1c"
+  },
+  {
     "organisationName": "Direct Chemist Outlet Ripponlea",
     "tradingName": null,
     "certificateNumber": "737",
@@ -28725,21 +28500,6 @@
     "certificateId": "55dc689c-aecf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Direct Chemist Outlet Thornbury",
-    "tradingName": null,
-    "certificateNumber": "1233",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "THORNBURY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-02T00:00:00",
-    "expiryDate": "2027-01-10T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "fe421e83-b3cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Direct Chemist Outlet Thornhill Park",
     "tradingName": null,
     "certificateNumber": "7067",
@@ -28800,21 +28560,6 @@
     "certificateId": "0fe6e9c4-b46b-4fef-9f31-edfbac573066"
   },
   {
-    "organisationName": "Direct Chemist Outlet Trafalgar",
-    "tradingName": null,
-    "certificateNumber": "4161",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "TRAFALGAR",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-28T00:00:00",
-    "expiryDate": "2027-01-12T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "a7e65f4f-b1c9-4a85-9ee3-9c676960411a"
-  },
-  {
     "organisationName": "Direct Chemist Outlet Truganina",
     "tradingName": null,
     "certificateNumber": "7140",
@@ -28873,6 +28618,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "7d477fbd-abcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Direct Chemist Outlet Waverley Gardens",
+    "tradingName": null,
+    "certificateNumber": "746",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MULGRAVE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-02-26T00:00:00",
+    "expiryDate": "2028-10-18T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "e8f4b53b-afcf-ed11-a7c7-00224818a1d1"
   },
   {
     "organisationName": "Direct Chemist Outlet Wendouree",
@@ -29203,21 +28963,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "e9c75c7b-aecf-ed11-a7c7-00224818a1d1"
-  },
-  {
-    "organisationName": "Discount Drug Stores Clontarf",
-    "tradingName": null,
-    "certificateNumber": "6384",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CLONTARF",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-03-06T00:00:00",
-    "expiryDate": "2027-05-23T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b465d2f2-b3cf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Discount Drug Stores Surrey Downs Pharmacy",
@@ -31065,21 +30810,6 @@
     "certificateId": "17387493-accf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Epic Pharmacy Lismore",
-    "tradingName": null,
-    "certificateNumber": "5576",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "LISMORE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-03-09T00:00:00",
-    "expiryDate": "2027-11-16T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "d07a9f02-adcf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Equal Health Pharmacy",
     "tradingName": null,
     "certificateNumber": "2401",
@@ -31950,7 +31680,7 @@
     "certificateId": "fb177223-b3cf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Florence Pharmacy Hornsby",
+    "organisationName": "Florence Pharmacy",
     "tradingName": null,
     "certificateNumber": "3637",
     "certifiedBy": "Pharmacy Guild of Australia",
@@ -32083,21 +31813,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "917929e7-b0cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Forbutts Keppel Street Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "2678",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BATHURST",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-05T00:00:00",
-    "expiryDate": "2027-02-23T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "24a2a4bf-24b3-4c13-8027-f4f9914f1c2c"
   },
   {
     "organisationName": "Fordgate Pharmacy",
@@ -32308,6 +32023,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "b04917bf-49c6-42ef-b2d8-858707724698"
+  },
+  {
+    "organisationName": "Frankston South Discount Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2652",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "FRANKSTON SOUTH",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-27T00:00:00",
+    "expiryDate": "2029-11-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "71bff4b5-030e-4509-a71f-b0a59be3345c"
   },
   {
     "organisationName": "Fraz Family Pharmacy Highett",
@@ -33945,21 +33675,6 @@
     "certificateId": "c24eef72-8cc5-4847-a92f-eeaf2b664d31"
   },
   {
-    "organisationName": "Gold Creek Discount Drug Store",
-    "tradingName": null,
-    "certificateNumber": "6032",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NICHOLLS",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-30T00:00:00",
-    "expiryDate": "2027-02-11T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "3d6c5f56-b0cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Gold Cross Pharmacy",
     "tradingName": null,
     "certificateNumber": "4396",
@@ -34320,21 +34035,6 @@
     "certificateId": "2e4f50c4-b1cf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Good Price Pharmacy Warehouse Carrara",
-    "tradingName": null,
-    "certificateNumber": "4809",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CARRARA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-28T00:00:00",
-    "expiryDate": "2027-02-08T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "9bf60c5e-69b9-4e0e-b160-852e67bb134d"
-  },
-  {
     "organisationName": "Good Price Pharmacy Warehouse Deagon",
     "tradingName": null,
     "certificateNumber": "2588",
@@ -34363,21 +34063,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "9df10b56-b3cf-ed11-a7c7-00224818a1d1"
-  },
-  {
-    "organisationName": "Good Price Pharmacy Warehouse Gympie",
-    "tradingName": null,
-    "certificateNumber": "4454",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "GYMPIE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-01T00:00:00",
-    "expiryDate": "2026-12-30T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "5bf99e18-4c49-4bd4-8a86-61482edcd691"
   },
   {
     "organisationName": "Good Price Pharmacy Warehouse Hillcrest",
@@ -34858,6 +34543,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "7b6a5394-f4ba-488d-b614-8819c14f81fb"
+  },
+  {
+    "organisationName": "Gordonvale Discount",
+    "tradingName": null,
+    "certificateNumber": "7130",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GORDONVALE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-03T00:00:00",
+    "expiryDate": "2029-01-23T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8ffca4f7-26f1-40d6-a4bb-4f5f1a83806c"
   },
   {
     "organisationName": "Gordonvale Discount Drug Store",
@@ -35820,6 +35520,21 @@
     "certificateId": "14f43ca3-b3cf-ed11-a7c7-00224818a490"
   },
   {
+    "organisationName": "Halfpenny Discount Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4409",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COBURG",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-23T00:00:00",
+    "expiryDate": "2029-12-25T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9ebcb511-accf-ed11-a7c7-00224818ac1c"
+  },
+  {
     "organisationName": "Hall Street Discount Pharmacy",
     "tradingName": null,
     "certificateNumber": "5067",
@@ -36523,21 +36238,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "b9452918-df2f-4bda-a5a7-51c30f5c8b17"
-  },
-  {
-    "organisationName": "Healthfirst Family Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6003",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "HALLAM",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-10T00:00:00",
-    "expiryDate": "2027-01-12T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "ea9b7fa7-97ab-4868-bc47-ab70965e0c34"
   },
   {
     "organisationName": "HealthHQ Bexley Pharmacy",
@@ -37335,7 +37035,7 @@
     "certificateId": "52b04f4d-ed78-40b1-af5c-d125ebe58853"
   },
   {
-    "organisationName": "Heathershaws Compounding Pharmacy",
+    "organisationName": "Heathershaw's Compounding Pharmacy",
     "tradingName": null,
     "certificateNumber": "3400",
     "certifiedBy": "Pharmacy Guild of Australia",
@@ -37448,7 +37148,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-15T00:00:00",
-    "expiryDate": "2027-03-10T00:00:00",
+    "expiryDate": "2027-05-10T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -38408,7 +38108,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-18T00:00:00",
-    "expiryDate": "2027-03-14T00:00:00",
+    "expiryDate": "2027-05-26T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -38458,6 +38158,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "e3f4c5e2-73da-4498-925d-214a7c137aed"
+  },
+  {
+    "organisationName": "HPS Pharmacies Gold Coast",
+    "tradingName": null,
+    "certificateNumber": "6512",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SOUTHPORT",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-04T00:00:00",
+    "expiryDate": "2029-11-20T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "df92b344-accf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "HPS Pharmacies Hobart",
@@ -38608,6 +38323,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "cd8060e4-afcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Humphries Road Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6026",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "FRANKSTON SOUTH",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-29T00:00:00",
+    "expiryDate": "2029-10-28T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3900a76a-1024-49ad-8582-e3bae39eeaf1"
   },
   {
     "organisationName": "Hunt Club Discount Drug Store",
@@ -39075,21 +38805,6 @@
     "certificateId": "2b90c440-b1cf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Inglewood Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "3612",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "INGLEWOOD",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-23T00:00:00",
-    "expiryDate": "2027-01-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "1db56663-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Inglewood Pharmacy VIC",
     "tradingName": null,
     "certificateNumber": "1924",
@@ -39133,6 +38848,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "4741db0b-e6bb-4308-a25f-38a0b31b7116"
+  },
+  {
+    "organisationName": "Innisfail Day & Night Soul Pattinson",
+    "tradingName": null,
+    "certificateNumber": "757",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "INNISFAIL",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-18T00:00:00",
+    "expiryDate": "2029-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "c8b00c0f-2a9b-48c5-ad32-437664c67f83"
   },
   {
     "organisationName": "InstantScripts Pharmacy Health Hub Horsham",
@@ -40155,21 +39885,6 @@
     "certificateId": "e576676f-aecf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Kandos Rylstone Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "5315",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "KANDOS",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-02-19T00:00:00",
-    "expiryDate": "2027-02-22T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "da61b64e-6a52-43f5-b4d9-28930dcb1415"
-  },
-  {
     "organisationName": "Kangaroo Flat Community Pharmacy",
     "tradingName": null,
     "certificateNumber": "3860",
@@ -40453,6 +40168,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "ec8963ef-b4cf-ed11-a7c7-00224818ac1c"
+  },
+  {
+    "organisationName": "Keilor Downs Caring Chemist",
+    "tradingName": null,
+    "certificateNumber": "2457",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KEILOR DOWNS",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-24T00:00:00",
+    "expiryDate": "2029-08-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8b5ee7e1-ba31-4147-846b-16b4c25628f3"
   },
   {
     "organisationName": "Keilor Park Pharmacy",
@@ -42390,21 +42120,6 @@
     "certificateId": "6fe6c3ef-fb63-4905-90bc-65420c9e3093"
   },
   {
-    "organisationName": "Leichhardt Chemist",
-    "tradingName": null,
-    "certificateNumber": "5183",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "LEICHHARDT",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-05T00:00:00",
-    "expiryDate": "2027-02-07T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "afbcb511-accf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "Leighton Beach Drive-In Pharmacy",
     "tradingName": null,
     "certificateNumber": "4960",
@@ -43650,21 +43365,6 @@
     "certificateId": "f5797993-aecf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Loganholme Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4439",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "LOGANHOLME",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-20T00:00:00",
-    "expiryDate": "2027-01-18T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "81a1ee99-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Loganholme Village Chempro Chemist",
     "tradingName": null,
     "certificateNumber": "4667",
@@ -44235,21 +43935,6 @@
     "certificateId": "6d8160bb-bc74-4cb5-90b9-7958b03ca205"
   },
   {
-    "organisationName": "Macquarie Health Hub Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "3827",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NORTH RYDE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-16T00:00:00",
-    "expiryDate": "2027-01-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "5590138f-b3cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Madeley Amcal Pharmacy",
     "tradingName": null,
     "certificateNumber": "6763",
@@ -44527,8 +44212,8 @@
     "city": "MALVERN",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-09-27T00:00:00",
-    "expiryDate": "2026-12-27T00:00:00",
+    "currentCertificationDate": "2026-09-27T00:00:00",
+    "expiryDate": "2029-12-24T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -44668,6 +44353,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "464d79a6-7abd-485f-a877-24fed7c4cdbc"
+  },
+  {
+    "organisationName": "Manly Corso Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "1986",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MANLY",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-02T00:00:00",
+    "expiryDate": "2029-11-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "48b05221-7b5c-42d2-967f-f39c7c7a9278"
   },
   {
     "organisationName": "Manly Vale Pharmacy",
@@ -44895,21 +44595,6 @@
     "certificateId": "f20ad599-04e7-4de5-8acc-8220fd9c0bd0"
   },
   {
-    "organisationName": "Marden Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "1482",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MARDEN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-21T00:00:00",
-    "expiryDate": "2027-01-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "df83fc80-300b-4831-bf8a-50ef61a6f7b0"
-  },
-  {
     "organisationName": "Mareeba Wholelife Pharmacy & Healthfoods",
     "tradingName": null,
     "certificateNumber": "4810",
@@ -45028,21 +44713,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "ddc9e909-b0cf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Marraboor Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4550",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SWAN HILL",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-05-15T00:00:00",
-    "expiryDate": "2027-10-06T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "e7c3b8f2-f893-49fa-ae44-2fb34ce8d7a4"
   },
   {
     "organisationName": "Marryatville Pharmacy",
@@ -45758,7 +45428,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-29T00:00:00",
-    "expiryDate": "2027-04-20T00:00:00",
+    "expiryDate": "2027-06-25T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -46693,6 +46363,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "f8134b3a-7240-40ca-bf5a-a0e8a550315c"
+  },
+  {
+    "organisationName": "Miller Street Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3709",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PYRMONT",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-29T00:00:00",
+    "expiryDate": "2029-11-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "0c760c96-e1fb-4f01-9150-6e7d5527653a"
   },
   {
     "organisationName": "Millers Pharmacy",
@@ -48570,21 +48255,6 @@
     "certificateId": "de8963ef-b4cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "MyCare Jannali Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4832",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "JANNALI",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-07T00:00:00",
-    "expiryDate": "2027-01-10T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "a62a0cc8-17ae-42a1-9638-754b86fa200b"
-  },
-  {
     "organisationName": "Myrtle Street Pharmacy",
     "tradingName": null,
     "certificateNumber": "4233",
@@ -49440,21 +49110,6 @@
     "certificateId": "bdb0c409-afcf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "National Pharmacies Port Lincoln",
-    "tradingName": null,
-    "certificateNumber": "4152",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PORT LINCOLN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-10T00:00:00",
-    "expiryDate": "2027-01-10T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "ae20b229-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "National Pharmacies Port Pirie",
     "tradingName": null,
     "certificateNumber": "4153",
@@ -49478,7 +49133,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-28T00:00:00",
-    "expiryDate": "2027-04-20T00:00:00",
+    "expiryDate": "2027-07-20T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -49890,51 +49545,6 @@
     "certificateId": "99e349ef-accf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Newbery Chemists Kadina",
-    "tradingName": null,
-    "certificateNumber": "4244",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "KADINA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-07T00:00:00",
-    "expiryDate": "2027-01-25T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "14431e83-b3cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Newbery Chemists Moonta",
-    "tradingName": null,
-    "certificateNumber": "4241",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MOONTA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-07T00:00:00",
-    "expiryDate": "2027-01-25T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b01877e1-abcf-ed11-a7c7-00224818a1d1"
-  },
-  {
-    "organisationName": "Newbery Chemists Wallaroo",
-    "tradingName": null,
-    "certificateNumber": "4242",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "WALLAROO",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-07T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "28c07199-aecf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "Newlife Pharmacy",
     "tradingName": null,
     "certificateNumber": "3903",
@@ -49980,6 +49590,21 @@
     "certificateId": "c23f874d-0e82-4559-85f7-8ee722f52f79"
   },
   {
+    "organisationName": "Newport Pharmacy - NSW",
+    "tradingName": null,
+    "certificateNumber": "2806",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NEWPORT",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-05-29T00:00:00",
+    "expiryDate": "2029-05-27T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "73f2a756-4ce7-43a8-9530-ba54cf49537b"
+  },
+  {
     "organisationName": "Newton & Leung Pharmacy",
     "tradingName": null,
     "certificateNumber": "3907",
@@ -50008,21 +49633,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "3580f69d-afcf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Newtown Discount Drug Store",
-    "tradingName": null,
-    "certificateNumber": "3239",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NEWTOWN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-15T00:00:00",
-    "expiryDate": "2027-01-13T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "10f1307b-44b9-4d0d-8bb3-26214e7a896e"
   },
   {
     "organisationName": "Newtown Pharmacy",
@@ -50353,6 +49963,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "70d65e9f-bb2b-4499-9daf-66a3a19b571c"
+  },
+  {
+    "organisationName": "Norseman Gold Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5950",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NORSEMAN",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-07-09T00:00:00",
+    "expiryDate": "2029-02-19T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5aa374ed-f497-4cbd-97b2-9179cb4842e4"
   },
   {
     "organisationName": "North Adelaide Pharmacy",
@@ -50805,6 +50430,21 @@
     "certificateId": "f7f00b56-b3cf-ed11-a7c7-00224818a1d1"
   },
   {
+    "organisationName": "Northpharm Stuart Park Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2445",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "STUART PARK",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-06-23T00:00:00",
+    "expiryDate": "2029-12-19T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "718a81f6-b4cf-ed11-a7c7-00224818a490"
+  },
+  {
     "organisationName": "Northpoint Plaza Pharmacy",
     "tradingName": null,
     "certificateNumber": "2606",
@@ -50925,21 +50565,6 @@
     "certificateId": "3a3e9fb3-b3a2-4242-b88b-17fe87ad60f9"
   },
   {
-    "organisationName": "Nova Pharmacy Waverley Gardens",
-    "tradingName": null,
-    "certificateNumber": "746",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MULGRAVE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2026-02-26T00:00:00",
-    "expiryDate": "2028-10-18T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "e8f4b53b-afcf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "Numurkah Pharmacy",
     "tradingName": null,
     "certificateNumber": "2317",
@@ -50983,21 +50608,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "22c2d986-b0cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Nyora Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6416",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NYORA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-12T00:00:00",
-    "expiryDate": "2027-01-10T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "bc3668b1-449b-40e1-a0f4-060d215dbcce"
   },
   {
     "organisationName": "Oak Flats Pharmacy",
@@ -51885,21 +51495,6 @@
     "certificateId": "8bbede9e-b0cf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Oran Park Discount Chemist",
-    "tradingName": null,
-    "certificateNumber": "7034",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "ORAN PARK",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-11T00:00:00",
-    "expiryDate": "2027-01-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "4664086c-3e91-4dc3-bf44-f16a3642e799"
-  },
-  {
     "organisationName": "Orana Mall Pharmacy",
     "tradingName": null,
     "certificateNumber": "3265",
@@ -52348,21 +51943,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "a66aab49-b6c3-450f-b802-de5613d79a34"
-  },
-  {
-    "organisationName": "Palm Island Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6581",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PALM ISLAND",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-09T00:00:00",
-    "expiryDate": "2027-02-07T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "823817c9-aecf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Palm Springs Pharmacy",
@@ -53280,21 +52860,6 @@
     "certificateId": "f7cb0423-f79f-4e69-8f82-ac96ac261bdc"
   },
   {
-    "organisationName": "Petrie Chempro Chemist",
-    "tradingName": null,
-    "certificateNumber": "454",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PETRIE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-15T00:00:00",
-    "expiryDate": "2027-02-18T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "293013b8-adcf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Petrie Discount Drug Store",
     "tradingName": null,
     "certificateNumber": "3752",
@@ -53985,21 +53550,6 @@
     "certificateId": "d76b5f56-b0cf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Pharmacy 4 Less Revesby",
-    "tradingName": null,
-    "certificateNumber": "2532",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "REVESBY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-06T00:00:00",
-    "expiryDate": "2027-04-04T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "5ec92d82-b2cf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "Pharmacy 4 Less Ringwood",
     "tradingName": null,
     "certificateNumber": "6465",
@@ -54643,21 +54193,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "13cf64ab-d2ea-4298-a92f-546941e54173"
-  },
-  {
-    "organisationName": "Pharmacy 777 Jindalee",
-    "tradingName": null,
-    "certificateNumber": "5369",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "JINDALEE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-12T00:00:00",
-    "expiryDate": "2027-01-17T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "3403dbf0-6c28-4775-8ffe-03fb9a111ab0"
   },
   {
     "organisationName": "Pharmacy 777 Joondalup",
@@ -56610,6 +56145,21 @@
     "certificateId": "4267e9c2-7740-401e-b4bb-f39275c2a14f"
   },
   {
+    "organisationName": "Portarlington Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "218",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PORTARLINGTON",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-17T00:00:00",
+    "expiryDate": "2029-12-09T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "c202c629-afcf-ed11-a7c7-00224818a1d1"
+  },
+  {
     "organisationName": "Portland Amcal Pharmacy",
     "tradingName": null,
     "certificateNumber": "513",
@@ -56638,21 +56188,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "5c0ea508-b1cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Portland Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "72",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PORTLAND",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-06T00:00:00",
-    "expiryDate": "2027-02-22T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "9d987527-50a0-4318-a60e-f5771c2aa69f"
   },
   {
     "organisationName": "Post Office Pharmacy St Marys",
@@ -56953,21 +56488,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "ad8981f6-b4cf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Priceline Pharmacy Albert Street",
-    "tradingName": null,
-    "certificateNumber": "6423",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BRISBANE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-15T00:00:00",
-    "expiryDate": "2027-01-21T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "d6c82d82-b2cf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Priceline Pharmacy Albury",
@@ -57748,21 +57268,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "9ed4d51c-b3cf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Priceline Pharmacy Cabramatta",
-    "tradingName": null,
-    "certificateNumber": "4032",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CABRAMATTA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-05T00:00:00",
-    "expiryDate": "2027-02-28T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "3b74a983-adcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Priceline Pharmacy Caddens Corner",
@@ -59100,21 +58605,6 @@
     "certificateId": "c1c371cf-6257-4d27-890f-eedb42d7cf2a"
   },
   {
-    "organisationName": "Priceline Pharmacy Gymea",
-    "tradingName": null,
-    "certificateNumber": "5135",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "GYMEA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-16T00:00:00",
-    "expiryDate": "2027-02-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "4cfdda4f-b3cf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "Priceline Pharmacy Gympie",
     "tradingName": null,
     "certificateNumber": "1850",
@@ -59910,36 +59400,6 @@
     "certificateId": "81ee74b1-aecf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Priceline Pharmacy Macquarie Centre",
-    "tradingName": null,
-    "certificateNumber": "2880",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NORTH RYDE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-17T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "9812b789-aecf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Priceline Pharmacy Macquarie Centre Upper",
-    "tradingName": null,
-    "certificateNumber": "2883",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NORTH RYDE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-17T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b219a2ef-b2cf-ed11-a7c7-00224818ac1c"
-  },
-  {
     "organisationName": "Priceline Pharmacy Maddington",
     "tradingName": null,
     "certificateNumber": "887",
@@ -60435,21 +59895,6 @@
     "certificateId": "232c319e-2a0a-4d2d-bb09-c437e0bc8115"
   },
   {
-    "organisationName": "Priceline Pharmacy Mount View",
-    "tradingName": null,
-    "certificateNumber": "6898",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "REDBANK PLAINS",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-17T00:00:00",
-    "expiryDate": "2027-01-17T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "6e2a3fe8-b2cf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Priceline Pharmacy Mountain Gate",
     "tradingName": null,
     "certificateNumber": "3419",
@@ -60943,21 +60388,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "0b92a663-adcf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Priceline Pharmacy Park Street Sydney",
-    "tradingName": null,
-    "certificateNumber": "5749",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SYDNEY",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-07T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "fbe43833-b2cf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Priceline Pharmacy Parkhurst",
@@ -62595,21 +62025,6 @@
     "certificateId": "d6f0505f-6bed-4a3b-8b0f-8c4b4be0ec6f"
   },
   {
-    "organisationName": "Priceline Pharmacy Warringah Mall",
-    "tradingName": null,
-    "certificateNumber": "5724",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BROOKVALE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2026-05-20T00:00:00",
-    "expiryDate": "2029-05-13T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "0778d72a-b96e-4c40-ad59-ae7b2522f863"
-  },
-  {
     "organisationName": "Priceline Pharmacy Warwick",
     "tradingName": null,
     "certificateNumber": "1346",
@@ -63675,36 +63090,6 @@
     "certificateId": "6a1685fb-b3cf-ed11-a7c7-00224818a490"
   },
   {
-    "organisationName": "Ramsay Pharmacy Cleveland",
-    "tradingName": null,
-    "certificateNumber": "904",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CLEVELAND",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-30T00:00:00",
-    "expiryDate": "2027-01-28T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "8710b42f-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Ramsay Pharmacy Cleveland Central",
-    "tradingName": null,
-    "certificateNumber": "905",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CLEVELAND",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-08T00:00:00",
-    "expiryDate": "2027-01-30T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "f16bdb8d-b4cf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "Ramsay Pharmacy Coffs Central",
     "tradingName": null,
     "certificateNumber": "4486",
@@ -63763,21 +63148,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "10b37d5e-aecf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Ramsay Pharmacy Forest Lake",
-    "tradingName": null,
-    "certificateNumber": "1769",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "FOREST LAKE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-10T00:00:00",
-    "expiryDate": "2027-02-22T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "222f1c4f-adcf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "Ramsay Pharmacy Glenhuntly",
@@ -64273,6 +63643,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "64fb7319-8281-46ec-9d53-2b9327a40996"
+  },
+  {
+    "organisationName": "Ramsay Pharmacy St George Private Hospital",
+    "tradingName": null,
+    "certificateNumber": "471",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KOGARAH",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-02T00:00:00",
+    "expiryDate": "2029-11-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "de057322-b1cf-ed11-a7c7-00224818a490"
   },
   {
     "organisationName": "Ramsay Pharmacy Sunshine Coast University Private Hospital",
@@ -65648,7 +65033,7 @@
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2024-11-16T00:00:00",
-    "expiryDate": "2027-03-09T00:00:00",
+    "expiryDate": "2027-05-08T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -66118,6 +65503,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "4588926c-c2bd-417a-8eb9-96835b5827ef"
+  },
+  {
+    "organisationName": "Salisbury Discount Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "781",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SALISBURY",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-23T00:00:00",
+    "expiryDate": "2029-11-20T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5e6e1cf4-e855-47dd-9084-173d5cf61b4e"
   },
   {
     "organisationName": "Salisbury North Pharmacist Advice",
@@ -66960,6 +66360,21 @@
     "certificateId": "44a9e395-1252-4861-bb92-96ccb25fbd04"
   },
   {
+    "organisationName": "Shire Compounding Chemist",
+    "tradingName": null,
+    "certificateNumber": "7151",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MIRANDA",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-31T00:00:00",
+    "expiryDate": "2029-02-26T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d1262ef3-efa5-4d5b-93b5-58bd0d3c656a"
+  },
+  {
     "organisationName": "Shire Pharmacy",
     "tradingName": null,
     "certificateNumber": "6964",
@@ -67365,19 +66780,19 @@
     "certificateId": "910ad423-b4cf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Slade Pharmacy Mt Lawley",
+    "organisationName": "Slade Pharmacy Lismore",
     "tradingName": null,
-    "certificateNumber": "6141",
+    "certificateNumber": "5576",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MOUNT LAWLEY",
+    "city": "EAST LISMORE",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2025-11-06T00:00:00",
-    "expiryDate": "2028-08-29T00:00:00",
+    "currentCertificationDate": "2025-03-09T00:00:00",
+    "expiryDate": "2027-11-16T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
-    "certificateId": "1503f3e3-accf-ed11-a7c7-00224818a1d1"
+    "certificateId": "d07a9f02-adcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Slade Pharmacy New Town",
@@ -68850,21 +68265,6 @@
     "certificateId": "35f1abc9-abcf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Star Chemist Falcon",
-    "tradingName": null,
-    "certificateNumber": "3036",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "FALCON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-28T00:00:00",
-    "expiryDate": "2027-02-08T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "d2e446e2-b2cf-ed11-a7c7-00224818a490"
-  },
-  {
     "organisationName": "Star Chemist Huntfield Heights",
     "tradingName": null,
     "certificateNumber": "4676",
@@ -69435,21 +68835,6 @@
     "certificateId": "7f3a9c5a-accf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Star Discount Chemist West Ryde",
-    "tradingName": null,
-    "certificateNumber": "3740",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "WEST RYDE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-14T00:00:00",
-    "expiryDate": "2027-03-04T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "1cb6a176-b1cf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "Star Discount Pharmacy Collinswood",
     "tradingName": null,
     "certificateNumber": "2320",
@@ -70005,21 +69390,6 @@
     "certificateId": "c3b7451f-249f-4deb-9898-47267477da73"
   },
   {
-    "organisationName": "Sunnybank Hills Chempro Chemist",
-    "tradingName": null,
-    "certificateNumber": "6275",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "STRETTON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-20T00:00:00",
-    "expiryDate": "2027-01-05T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "81963bcf-1b12-401b-bffc-d0e18d55f8a4"
-  },
-  {
     "organisationName": "Sunnybank Hills Pharmacy",
     "tradingName": null,
     "certificateNumber": "984",
@@ -70153,6 +69523,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "7d7058a8-e1fe-404d-af33-b70e05f0958b"
+  },
+  {
+    "organisationName": "SuperChem Blacktown Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5073",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BLACKTOWN",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-06-29T00:00:00",
+    "expiryDate": "2029-09-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "af53fadf-48d7-4ce2-90d2-a4a3d9c40bae"
   },
   {
     "organisationName": "SuperChem Butler",
@@ -70864,7 +70249,7 @@
     "tradingName": null,
     "certificateNumber": "6286",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "TARNEIT",
+    "city": "HOPPERS CROSSING",
     "country": "Australia",
     "status": "Active",
     "currentCertificationDate": "2025-05-18T00:00:00",
@@ -71128,21 +70513,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "01f618ac-adcf-ed11-a7c7-00224818a490"
-  },
-  {
-    "organisationName": "Territory Pharmacy Stuart Park",
-    "tradingName": null,
-    "certificateNumber": "2445",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "STUART PARK",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2026-06-23T00:00:00",
-    "expiryDate": "2029-12-19T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "718a81f6-b4cf-ed11-a7c7-00224818a490"
   },
   {
     "organisationName": "Territory Pharmacy Terrace",
@@ -72750,21 +72120,6 @@
     "certificateId": "1dd444ec-bd00-4787-a356-e5b75b440225"
   },
   {
-    "organisationName": "TerryWhite Chemmart Birkdale",
-    "tradingName": null,
-    "certificateNumber": "6246",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BIRKDALE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-10T00:00:00",
-    "expiryDate": "2027-01-12T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "0f03ed01-11fb-460d-8a42-8a09011df2c4"
-  },
-  {
     "organisationName": "Terrywhite Chemmart Birrong",
     "tradingName": null,
     "certificateNumber": "3288",
@@ -73590,6 +72945,21 @@
     "certificateId": "2334b697-b1cf-ed11-a7c7-6045bd3d5090"
   },
   {
+    "organisationName": "Terrywhite Chemmart Clontarf",
+    "tradingName": null,
+    "certificateNumber": "6384",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CLONTARF",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2025-03-06T00:00:00",
+    "expiryDate": "2027-05-23T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b465d2f2-b3cf-ed11-a7c7-6045bd3d5090"
+  },
+  {
     "organisationName": "TerryWhite Chemmart Coffs Express",
     "tradingName": null,
     "certificateNumber": "6297",
@@ -73603,21 +72973,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "f91003ec-42d0-4f61-a116-80aa7de13570"
-  },
-  {
-    "organisationName": "TerryWhite Chemmart Coffs Harbour",
-    "tradingName": null,
-    "certificateNumber": "3436",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "COFFS HARBOUR",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-15T00:00:00",
-    "expiryDate": "2027-03-07T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "e8f7496c-b4cf-ed11-a7c7-00224818a490"
   },
   {
     "organisationName": "TerryWhite Chemmart Cohuna",
@@ -74520,21 +73875,6 @@
     "certificateId": "56362458-6c25-4186-8aa9-79311004901b"
   },
   {
-    "organisationName": "TerryWhite Chemmart Halls Head",
-    "tradingName": null,
-    "certificateNumber": "3871",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "HALLS HEAD",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-17T00:00:00",
-    "expiryDate": "2027-02-08T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "a8a37d03-aecf-ed11-a7c7-00224818a1d1"
-  },
-  {
     "organisationName": "TerryWhite Chemmart Hamilton",
     "tradingName": null,
     "certificateNumber": "1947",
@@ -75420,6 +74760,21 @@
     "certificateId": "9c35d72b-aecf-ed11-a7c7-00224818ac1c"
   },
   {
+    "organisationName": "TerryWhite Chemmart Maple Street",
+    "tradingName": null,
+    "certificateNumber": "2072",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COOROY",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-07-30T00:00:00",
+    "expiryDate": "2029-09-27T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3a9aff1f-4a06-4d76-8391-7f0a77d6e84b"
+  },
+  {
     "organisationName": "TerryWhite Chemmart Margate",
     "tradingName": null,
     "certificateNumber": "1733",
@@ -75658,21 +75013,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "c4989605-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "TerryWhite Chemmart Mont Albert",
-    "tradingName": null,
-    "certificateNumber": "4867",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MONT ALBERT",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-19T00:00:00",
-    "expiryDate": "2027-01-26T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "48c92d82-b2cf-ed11-a7c7-00224818ac1c"
   },
   {
     "organisationName": "TerryWhite Chemmart Montmorency",
@@ -76215,21 +75555,6 @@
     "certificateId": "f6968b0e-7b99-43a8-8c12-c19c4f72ec81"
   },
   {
-    "organisationName": "TerryWhite Chemmart Old Reynella",
-    "tradingName": null,
-    "certificateNumber": "2934",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "OLD REYNELLA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-31T00:00:00",
-    "expiryDate": "2027-02-04T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "2d3cbb16-b0cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "TerryWhite Chemmart O'Sullivan Beach",
     "tradingName": null,
     "certificateNumber": "5224",
@@ -76648,21 +75973,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "e7c954d3-afcf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "TerryWhite Chemmart Rivervale",
-    "tradingName": null,
-    "certificateNumber": "1637",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "RIVERVALE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2026-05-30T00:00:00",
-    "expiryDate": "2029-08-29T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "9dfc4469-afcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "TerryWhite Chemmart Rockhampton Day and Night",
@@ -77580,6 +76890,21 @@
     "certificateId": "60ae031e-accf-ed11-a7c7-00224818a1d1"
   },
   {
+    "organisationName": "Terrywhite Chemmart Werribee",
+    "tradingName": null,
+    "certificateNumber": "6178",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "WERRIBEE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-25T00:00:00",
+    "expiryDate": "2029-02-26T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d2d8aca9-ade2-4885-8d1e-adeca1e4b05b"
+  },
+  {
     "organisationName": "TerryWhite Chemmart West Beach",
     "tradingName": null,
     "certificateNumber": "3240",
@@ -77683,21 +77008,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "443c7c5d-adcf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "TerryWhite Chemmart White Hills",
-    "tradingName": null,
-    "certificateNumber": "564",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BENDIGO",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-10T00:00:00",
-    "expiryDate": "2027-01-24T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "193dd028-ffdc-4d32-9d4b-bcc9c1c4e58a"
   },
   {
     "organisationName": "TerryWhite Chemmart Whitford City",
@@ -78457,8 +77767,8 @@
     "city": "GLEN WAVERLEY",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-09-25T00:00:00",
-    "expiryDate": "2026-12-25T00:00:00",
+    "currentCertificationDate": "2026-09-25T00:00:00",
+    "expiryDate": "2029-10-21T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -78508,21 +77818,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "41fcd2d7-69a4-40ad-9659-8fb24fd26bf8"
-  },
-  {
-    "organisationName": "The Green Dispensary Erindale",
-    "tradingName": null,
-    "certificateNumber": "1035",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "KENSINGTON GARDENS",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-03T00:00:00",
-    "expiryDate": "2027-01-11T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "c030876e-51ee-4799-ac5f-84b92d4b0486"
   },
   {
     "organisationName": "The Green Dispensary Stirling",
@@ -78855,6 +78150,21 @@
     "certificateId": "eddf9100-2066-4df8-b79b-8451262c84cc"
   },
   {
+    "organisationName": "The Sands Centre Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5696",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COOLOOLA COVE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-09-16T00:00:00",
+    "expiryDate": "2029-11-06T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "7f12b348-b4cf-ed11-a7c7-6045bd3d5090"
+  },
+  {
     "organisationName": "The Specialist Centre Pharmacy",
     "tradingName": null,
     "certificateNumber": "657",
@@ -78943,21 +78253,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "9d2fdd61-b4cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Thengs Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "2515",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CABRAMATTA",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-21T00:00:00",
-    "expiryDate": "2027-01-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "fceeb526-adcf-ed11-a7c7-00224818a490"
   },
   {
     "organisationName": "Theodore Pharmacy",
@@ -79333,21 +78628,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6092b2fb-c5d8-4317-94ac-524443aa6547"
-  },
-  {
-    "organisationName": "Tom Lane Pharmacy Botanic Ridge",
-    "tradingName": null,
-    "certificateNumber": "6891",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BOTANIC RIDGE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-31T00:00:00",
-    "expiryDate": "2027-02-07T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "e27e33d2-adcf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "Tom Lane Pharmacy Craigieburn",
@@ -80820,21 +80100,6 @@
     "certificateId": "3c93bea1-b4cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "United Chemists North Lakes",
-    "tradingName": null,
-    "certificateNumber": "5755",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NORTH LAKES",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-11-24T00:00:00",
-    "expiryDate": "2027-02-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "ef85cc89-a519-4d6e-964d-30058eb20625"
-  },
-  {
     "organisationName": "United Chemists North Shore",
     "tradingName": null,
     "certificateNumber": "248",
@@ -80998,6 +80263,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "31aaecd9-b3cf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "United Chemists Tennant Creek",
+    "tradingName": null,
+    "certificateNumber": "4564",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "TENNANT CREEK",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-25T00:00:00",
+    "expiryDate": "2028-11-23T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "713c0e3a-48b5-4872-a1f2-5865d282835f"
   },
   {
     "organisationName": "United Chemists West Mackay",
@@ -81615,21 +80895,6 @@
     "certificateId": "02695f74-b3cf-ed11-a7c7-00224818ac1c"
   },
   {
-    "organisationName": "Vitality Pharmacy Warehouse Cooktown",
-    "tradingName": null,
-    "certificateNumber": "739",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "COOKTOWN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-12-07T00:00:00",
-    "expiryDate": "2027-01-06T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b5e43833-b2cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Viva Pharmacy",
     "tradingName": null,
     "certificateNumber": "6123",
@@ -81823,21 +81088,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "8d7a9f02-adcf-ed11-a7c7-6045bd3d5090"
-  },
-  {
-    "organisationName": "Walloon Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "5375",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "WALLOON",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2025-02-03T00:00:00",
-    "expiryDate": "2027-03-08T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "48a37d03-aecf-ed11-a7c7-00224818a1d1"
   },
   {
     "organisationName": "Wall's Pharmacy",
@@ -82305,6 +81555,21 @@
     "certificateId": "96386a00-d71d-48f2-ba5e-8897b754130d"
   },
   {
+    "organisationName": "Warringah Mall Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5724",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BROOKVALE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-05-20T00:00:00",
+    "expiryDate": "2029-05-13T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "0778d72a-b96e-4c40-ad59-ae7b2522f863"
+  },
+  {
     "organisationName": "Warwick Discount Drug Store",
     "tradingName": null,
     "certificateNumber": "123",
@@ -82633,6 +81898,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "562eaf23-6b2c-479f-810f-e1c865e68b6f"
+  },
+  {
+    "organisationName": "Weipa Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3664",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NANUM",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-08-31T00:00:00",
+    "expiryDate": "2029-04-16T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8f4187e2-108c-4a85-9ff2-9cc3664273ed"
   },
   {
     "organisationName": "Wellers Hill Pharmacy",
@@ -83310,21 +82590,6 @@
     "certificateId": "ff2b0e6e-fd18-4627-8664-feef8ef49c36"
   },
   {
-    "organisationName": "Wheatbelt Health Centre Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6419",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "NORTHAM",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-31T00:00:00",
-    "expiryDate": "2027-02-14T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "7c06960b-b5cf-ed11-a7c7-6045bd3d5090"
-  },
-  {
     "organisationName": "Wheeler Heights Chempro Chemist",
     "tradingName": null,
     "certificateNumber": "3616",
@@ -83887,8 +83152,8 @@
     "city": "BUNBURY",
     "country": "Australia",
     "status": "Active",
-    "currentCertificationDate": "2024-09-28T00:00:00",
-    "expiryDate": "2026-12-28T00:00:00",
+    "currentCertificationDate": "2026-09-28T00:00:00",
+    "expiryDate": "2029-12-03T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
@@ -85185,21 +84450,6 @@
     "certificateId": "9a651a07-7db8-4943-aed2-653a4829de89"
   },
   {
-    "organisationName": "Yarra Glen Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "1098",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "YARRA GLEN",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-21T00:00:00",
-    "expiryDate": "2027-01-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "2923e107-3d0a-45b1-bb1c-e201f97dcc50"
-  },
-  {
     "organisationName": "Yarra Junction Pharmacy",
     "tradingName": null,
     "certificateNumber": "3999",
@@ -85770,6 +85020,21 @@
     "certificateId": "0cdc02b2-a31d-4174-8233-666f97bc4d8c"
   },
   {
+    "organisationName": "Your Discount Chemist Sovereign Hills",
+    "tradingName": null,
+    "certificateNumber": "6728",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "THRUMSTER",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-07-27T00:00:00",
+    "expiryDate": "2029-11-19T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "03c20f7e-bc92-4c5c-ad22-8d0a8065723c"
+  },
+  {
     "organisationName": "Your Discount Chemist Taree",
     "tradingName": null,
     "certificateNumber": "534",
@@ -85813,6 +85078,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "8aadddf9-af8f-4482-adf6-1cc2ace15eb4"
+  },
+  {
+    "organisationName": "Your Discount Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6825",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "ROXBURGH PARK",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-07-22T00:00:00",
+    "expiryDate": "2029-01-22T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "abe82441-7776-41c0-ac7d-fdf48cd0c81b"
   },
   {
     "organisationName": "Your Discount Pharmacy Brunswick",
@@ -86025,68 +85305,1284 @@
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
   },
   {
-    "organisationName": "Halfpenny Discount Pharmacy",
+    "organisationName": "Beldon Amcal Chemist",
     "tradingName": null,
-    "certificateNumber": "4409",
+    "certificateNumber": "2000",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "COBURG",
+    "city": "BELDON",
     "country": "Australia",
     "status": "Expired",
-    "currentCertificationDate": "2024-09-23T00:00:00",
-    "expiryDate": "2026-12-23T00:00:00",
+    "currentCertificationDate": "2024-10-06T00:00:00",
+    "expiryDate": "2027-01-17T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
-    "certificateId": "9ebcb511-accf-ed11-a7c7-00224818ac1c",
-    "delistedAt": "2026-12-22T01:14:38.589Z"
+    "certificateId": "c47a9f02-adcf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
   },
   {
-    "organisationName": "Portarlington Pharmacy",
+    "organisationName": "Benowa Village Chempro Pharmacy",
     "tradingName": null,
-    "certificateNumber": "218",
+    "certificateNumber": "6430",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "PORTARLINGTON",
+    "city": "AUSTRAL",
     "country": "Australia",
     "status": "Expired",
-    "currentCertificationDate": "2024-09-17T00:00:00",
-    "expiryDate": "2026-12-17T00:00:00",
+    "currentCertificationDate": "2024-10-31T00:00:00",
+    "expiryDate": "2027-02-14T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
-    "certificateId": "c202c629-afcf-ed11-a7c7-00224818a1d1",
-    "delistedAt": "2026-12-16T08:55:52.251Z"
+    "certificateId": "c092b344-accf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
   },
   {
-    "organisationName": "The Sands Centre Pharmacy",
+    "organisationName": "Beverley Pharmacy",
     "tradingName": null,
-    "certificateNumber": "5696",
+    "certificateNumber": "4018",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "COOLOOLA COVE",
+    "city": "BEVERLEY",
     "country": "Australia",
     "status": "Expired",
-    "currentCertificationDate": "2024-09-16T00:00:00",
-    "expiryDate": "2026-12-16T00:00:00",
+    "currentCertificationDate": "2024-10-16T00:00:00",
+    "expiryDate": "2027-01-21T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
-    "certificateId": "7f12b348-b4cf-ed11-a7c7-6045bd3d5090",
-    "delistedAt": "2026-12-15T14:36:17.157Z"
+    "certificateId": "ad1b1e0a-117d-4695-8646-ed30201d8dc8",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
   },
   {
-    "organisationName": "Caulfield Park Pharmacy",
+    "organisationName": "Blairgowrie Pharmacy",
     "tradingName": null,
-    "certificateNumber": "2932",
+    "certificateNumber": "2502",
     "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CAULFIELD NORTH",
+    "city": "BLAIRGOWRIE",
     "country": "Australia",
     "status": "Expired",
-    "currentCertificationDate": "2024-09-14T00:00:00",
-    "expiryDate": "2026-12-14T00:00:00",
+    "currentCertificationDate": "2024-11-25T00:00:00",
+    "expiryDate": "2027-01-11T00:00:00",
     "scopes": [
       "QCPP-PGA:AS 85000:2017"
     ],
-    "certificateId": "9d90c440-b1cf-ed11-a7c7-00224818a490",
-    "delistedAt": "2026-12-13T07:55:14.350Z"
+    "certificateId": "3d68ac6b-b5cf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Blooms the Chemist Kiama",
+    "tradingName": null,
+    "certificateNumber": "1478",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KIAMA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-12T00:00:00",
+    "expiryDate": "2027-01-26T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "a8772ab1-b3cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Blooms the Chemist Mudgee",
+    "tradingName": null,
+    "certificateNumber": "1277",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MUDGEE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2025-01-13T00:00:00",
+    "expiryDate": "2027-02-21T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "cede38db-b0cf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Blooms the Chemist Mudgee Southside",
+    "tradingName": null,
+    "certificateNumber": "5462",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MUDGEE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2025-01-13T00:00:00",
+    "expiryDate": "2027-02-21T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8d532faa-abcf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Brookton Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6397",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BROOKTON",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-10T00:00:00",
+    "expiryDate": "2027-01-21T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "f9b18ea3-903e-4593-a291-dd8b8434d69c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Campbelltown Medical Centre Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4048",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CAMPBELLTOWN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-24T00:00:00",
+    "expiryDate": "2027-01-18T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "fe11f635-b4cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Canley Heights Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4453",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CANLEY HEIGHTS",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-21T00:00:00",
+    "expiryDate": "2027-01-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "6bfc4469-afcf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "CareFirst Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "881",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CASTLE HILL",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-16T00:00:00",
+    "expiryDate": "2027-01-25T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "0fa78b8d-b5cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Carrum Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "1885",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CARRUM",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-15T00:00:00",
+    "expiryDate": "2027-02-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3f7a7993-aecf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Casuarina Health and Lifestyle Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6440",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CASUARINA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-16T00:00:00",
+    "expiryDate": "2027-01-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "35217f1f-f9ce-442f-8d9c-5effc5fff647",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Centennial Plaza Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4329",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SYDNEY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-02T00:00:00",
+    "expiryDate": "2027-02-02T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "181a99b1-b520-4a87-8d96-fec479f0f292",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Discount Centre Cardiff",
+    "tradingName": null,
+    "certificateNumber": "178",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CARDIFF",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-22T00:00:00",
+    "expiryDate": "2027-03-01T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "dc7a9f02-adcf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Belconnen Markets - Ibbott Lane",
+    "tradingName": null,
+    "certificateNumber": "6720",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BELCONNEN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-16T00:00:00",
+    "expiryDate": "2027-03-09T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "a8b8e703-b0cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Hornsby",
+    "tradingName": null,
+    "certificateNumber": "6015",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "HORNSBY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-05T00:00:00",
+    "expiryDate": "2027-01-05T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "66de2df3-aecf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Neutral Bay",
+    "tradingName": null,
+    "certificateNumber": "5790",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NEUTRAL BAY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-01T00:00:00",
+    "expiryDate": "2027-02-07T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d2e97361-be6d-448c-a2cb-9fb88fb8c2dc",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Pennant Hills",
+    "tradingName": null,
+    "certificateNumber": "3460",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PENNANT HILLS",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-11T00:00:00",
+    "expiryDate": "2027-01-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "1fa318b3-3604-4986-985d-ba81416b3f5d",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Port Adelaide",
+    "tradingName": null,
+    "certificateNumber": "1180",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PORT ADELAIDE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-30T00:00:00",
+    "expiryDate": "2027-01-12T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "508160e4-afcf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Chemist Warehouse Thomastown",
+    "tradingName": null,
+    "certificateNumber": "4891",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "THOMASTOWN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-17T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d804f1f6-aafb-4230-9702-127465bd18bb",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Citymed Compounding Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4570",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SYDNEY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-14T00:00:00",
+    "expiryDate": "2027-01-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "df6e00ab-b28f-4c5f-bbd0-305d5fe72616",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Clinicare Pharmacy Quairading",
+    "tradingName": null,
+    "certificateNumber": "3207",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "QUAIRADING",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-15T00:00:00",
+    "expiryDate": "2027-01-21T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "0f56a531-8b4e-40d8-bff1-4022fb68c984",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Copper Coast Pharmacists Advice",
+    "tradingName": null,
+    "certificateNumber": "5764",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KADINA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-07T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b41dc223-5cc9-4266-b093-3202fe398116",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Cremorne Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4438",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MOSMAN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-22T00:00:00",
+    "expiryDate": "2027-03-02T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9219a2ef-b2cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Dayboro Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3877",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "DAYBORO",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-15T00:00:00",
+    "expiryDate": "2027-01-20T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "e9a4f846-b1cf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Denny Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2769",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BEECROFT",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-17T00:00:00",
+    "expiryDate": "2027-01-25T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "61c3ce79-e866-4384-9307-48ca0b5f2125",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Direct Chemist Outlet Thornbury",
+    "tradingName": null,
+    "certificateNumber": "1233",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "THORNBURY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-02T00:00:00",
+    "expiryDate": "2027-01-10T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "fe421e83-b3cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Direct Chemist Outlet Trafalgar",
+    "tradingName": null,
+    "certificateNumber": "4161",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "TRAFALGAR",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-28T00:00:00",
+    "expiryDate": "2027-01-12T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "a7e65f4f-b1c9-4a85-9ee3-9c676960411a",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Forbutts Keppel Street Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2678",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BATHURST",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-05T00:00:00",
+    "expiryDate": "2027-02-23T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "24a2a4bf-24b3-4c13-8027-f4f9914f1c2c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Gold Creek Discount Drug Store",
+    "tradingName": null,
+    "certificateNumber": "6032",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NICHOLLS",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-30T00:00:00",
+    "expiryDate": "2027-02-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3d6c5f56-b0cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Good Price Pharmacy Warehouse Carrara",
+    "tradingName": null,
+    "certificateNumber": "4809",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CARRARA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-28T00:00:00",
+    "expiryDate": "2027-02-08T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9bf60c5e-69b9-4e0e-b160-852e67bb134d",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Good Price Pharmacy Warehouse Gympie",
+    "tradingName": null,
+    "certificateNumber": "4454",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GYMPIE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-01T00:00:00",
+    "expiryDate": "2026-12-30T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5bf99e18-4c49-4bd4-8a86-61482edcd691",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Healthfirst Family Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6003",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "HALLAM",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-10T00:00:00",
+    "expiryDate": "2027-01-12T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "ea9b7fa7-97ab-4868-bc47-ab70965e0c34",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Inglewood Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3612",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "INGLEWOOD",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-23T00:00:00",
+    "expiryDate": "2027-01-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "1db56663-b5cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Kandos Rylstone Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5315",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KANDOS",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2025-02-19T00:00:00",
+    "expiryDate": "2027-02-22T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "da61b64e-6a52-43f5-b4d9-28930dcb1415",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Leichhardt Chemist",
+    "tradingName": null,
+    "certificateNumber": "5183",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "LEICHHARDT",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-05T00:00:00",
+    "expiryDate": "2027-02-07T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "afbcb511-accf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Loganholme Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4439",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "LOGANHOLME",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-20T00:00:00",
+    "expiryDate": "2027-01-18T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "81a1ee99-b5cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Macquarie Health Hub Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "3827",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NORTH RYDE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-16T00:00:00",
+    "expiryDate": "2027-01-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5590138f-b3cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Marden Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "1482",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MARDEN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-21T00:00:00",
+    "expiryDate": "2027-01-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "df83fc80-300b-4831-bf8a-50ef61a6f7b0",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "MyCare Jannali Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4832",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "JANNALI",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-07T00:00:00",
+    "expiryDate": "2027-01-10T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "a62a0cc8-17ae-42a1-9638-754b86fa200b",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "National Pharmacies Port Lincoln",
+    "tradingName": null,
+    "certificateNumber": "4152",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PORT LINCOLN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-10T00:00:00",
+    "expiryDate": "2027-01-10T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "ae20b229-b5cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Newbery Chemists Kadina",
+    "tradingName": null,
+    "certificateNumber": "4244",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KADINA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-07T00:00:00",
+    "expiryDate": "2027-01-25T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "14431e83-b3cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Newbery Chemists Moonta",
+    "tradingName": null,
+    "certificateNumber": "4241",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MOONTA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-07T00:00:00",
+    "expiryDate": "2027-01-25T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b01877e1-abcf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Newbery Chemists Wallaroo",
+    "tradingName": null,
+    "certificateNumber": "4242",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "WALLAROO",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-07T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "28c07199-aecf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Newtown Discount Drug Store",
+    "tradingName": null,
+    "certificateNumber": "3239",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NEWTOWN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-15T00:00:00",
+    "expiryDate": "2027-01-13T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "10f1307b-44b9-4d0d-8bb3-26214e7a896e",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Nyora Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6416",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NYORA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-12T00:00:00",
+    "expiryDate": "2027-01-10T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "bc3668b1-449b-40e1-a0f4-060d215dbcce",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Oran Park Discount Chemist",
+    "tradingName": null,
+    "certificateNumber": "7034",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "ORAN PARK",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-11T00:00:00",
+    "expiryDate": "2027-01-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "4664086c-3e91-4dc3-bf44-f16a3642e799",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Palm Island Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6581",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PALM ISLAND",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-09T00:00:00",
+    "expiryDate": "2027-02-07T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "823817c9-aecf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Petrie Chempro Chemist",
+    "tradingName": null,
+    "certificateNumber": "454",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PETRIE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-15T00:00:00",
+    "expiryDate": "2027-02-18T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "293013b8-adcf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Pharmacy 777 Jindalee",
+    "tradingName": null,
+    "certificateNumber": "5369",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "JINDALEE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-12T00:00:00",
+    "expiryDate": "2027-01-17T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3403dbf0-6c28-4775-8ffe-03fb9a111ab0",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Portland Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "72",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "PORTLAND",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-06T00:00:00",
+    "expiryDate": "2027-02-22T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9d987527-50a0-4318-a60e-f5771c2aa69f",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Albert Street",
+    "tradingName": null,
+    "certificateNumber": "6423",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BRISBANE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-15T00:00:00",
+    "expiryDate": "2027-01-21T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d6c82d82-b2cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Cabramatta",
+    "tradingName": null,
+    "certificateNumber": "4032",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CABRAMATTA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-05T00:00:00",
+    "expiryDate": "2027-02-28T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3b74a983-adcf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Gymea",
+    "tradingName": null,
+    "certificateNumber": "5135",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GYMEA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-16T00:00:00",
+    "expiryDate": "2027-02-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "4cfdda4f-b3cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Macquarie Centre",
+    "tradingName": null,
+    "certificateNumber": "2880",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NORTH RYDE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-17T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "9812b789-aecf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Macquarie Centre Upper",
+    "tradingName": null,
+    "certificateNumber": "2883",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NORTH RYDE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-17T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b219a2ef-b2cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Mount View",
+    "tradingName": null,
+    "certificateNumber": "6898",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "REDBANK PLAINS",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-17T00:00:00",
+    "expiryDate": "2027-01-17T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "6e2a3fe8-b2cf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Priceline Pharmacy Park Street Sydney",
+    "tradingName": null,
+    "certificateNumber": "5749",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SYDNEY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-07T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "fbe43833-b2cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Ramsay Pharmacy Cleveland",
+    "tradingName": null,
+    "certificateNumber": "904",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CLEVELAND",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-30T00:00:00",
+    "expiryDate": "2027-01-28T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8710b42f-b5cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Ramsay Pharmacy Cleveland Central",
+    "tradingName": null,
+    "certificateNumber": "905",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CLEVELAND",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-08T00:00:00",
+    "expiryDate": "2027-01-30T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "f16bdb8d-b4cf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Ramsay Pharmacy Forest Lake",
+    "tradingName": null,
+    "certificateNumber": "1769",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "FOREST LAKE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-10T00:00:00",
+    "expiryDate": "2027-02-22T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "222f1c4f-adcf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Slade Pharmacy Mt Lawley",
+    "tradingName": null,
+    "certificateNumber": "6141",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MOUNT LAWLEY",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2025-11-06T00:00:00",
+    "expiryDate": "2028-08-29T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "1503f3e3-accf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Star Chemist Falcon",
+    "tradingName": null,
+    "certificateNumber": "3036",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "FALCON",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-28T00:00:00",
+    "expiryDate": "2027-02-08T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "d2e446e2-b2cf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Star Discount Chemist West Ryde",
+    "tradingName": null,
+    "certificateNumber": "3740",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "WEST RYDE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-14T00:00:00",
+    "expiryDate": "2027-03-04T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "1cb6a176-b1cf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Sunnybank Hills Chempro Chemist",
+    "tradingName": null,
+    "certificateNumber": "6275",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "STRETTON",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-20T00:00:00",
+    "expiryDate": "2027-01-05T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "81963bcf-1b12-401b-bffc-d0e18d55f8a4",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "TerryWhite Chemmart Birkdale",
+    "tradingName": null,
+    "certificateNumber": "6246",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BIRKDALE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-10T00:00:00",
+    "expiryDate": "2027-01-12T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "0f03ed01-11fb-460d-8a42-8a09011df2c4",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "TerryWhite Chemmart Coffs Harbour",
+    "tradingName": null,
+    "certificateNumber": "3436",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COFFS HARBOUR",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-15T00:00:00",
+    "expiryDate": "2027-03-07T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "e8f7496c-b4cf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "TerryWhite Chemmart Halls Head",
+    "tradingName": null,
+    "certificateNumber": "3871",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "HALLS HEAD",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-17T00:00:00",
+    "expiryDate": "2027-02-08T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "a8a37d03-aecf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "TerryWhite Chemmart Mont Albert",
+    "tradingName": null,
+    "certificateNumber": "4867",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MONT ALBERT",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-19T00:00:00",
+    "expiryDate": "2027-01-26T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "48c92d82-b2cf-ed11-a7c7-00224818ac1c",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "TerryWhite Chemmart Old Reynella",
+    "tradingName": null,
+    "certificateNumber": "2934",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "OLD REYNELLA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-31T00:00:00",
+    "expiryDate": "2027-02-04T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "2d3cbb16-b0cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "TerryWhite Chemmart White Hills",
+    "tradingName": null,
+    "certificateNumber": "564",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BENDIGO",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-10T00:00:00",
+    "expiryDate": "2027-01-24T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "193dd028-ffdc-4d32-9d4b-bcc9c1c4e58a",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "The Green Dispensary Erindale",
+    "tradingName": null,
+    "certificateNumber": "1035",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "KENSINGTON GARDENS",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-03T00:00:00",
+    "expiryDate": "2027-01-11T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "c030876e-51ee-4799-ac5f-84b92d4b0486",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Thengs Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "2515",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CABRAMATTA",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-21T00:00:00",
+    "expiryDate": "2027-01-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "fceeb526-adcf-ed11-a7c7-00224818a490",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Tom Lane Pharmacy Botanic Ridge",
+    "tradingName": null,
+    "certificateNumber": "6891",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "BOTANIC RIDGE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-31T00:00:00",
+    "expiryDate": "2027-02-07T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "e27e33d2-adcf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "United Chemists North Lakes",
+    "tradingName": null,
+    "certificateNumber": "5755",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NORTH LAKES",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-11-24T00:00:00",
+    "expiryDate": "2027-02-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "ef85cc89-a519-4d6e-964d-30058eb20625",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Vitality Pharmacy Warehouse Cooktown",
+    "tradingName": null,
+    "certificateNumber": "739",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "COOKTOWN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-12-07T00:00:00",
+    "expiryDate": "2027-01-06T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b5e43833-b2cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Walloon Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5375",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "WALLOON",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2025-02-03T00:00:00",
+    "expiryDate": "2027-03-08T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "48a37d03-aecf-ed11-a7c7-00224818a1d1",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Wheatbelt Health Centre Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6419",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "NORTHAM",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-31T00:00:00",
+    "expiryDate": "2027-02-14T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "7c06960b-b5cf-ed11-a7c7-6045bd3d5090",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
+  },
+  {
+    "organisationName": "Yarra Glen Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "1098",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "YARRA GLEN",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-21T00:00:00",
+    "expiryDate": "2027-01-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "2923e107-3d0a-45b1-bb1c-e201f97dcc50",
+    "delistedAt": "2026-12-22T23:43:40.662Z"
   },
   {
     "organisationName": "Direct Chemist Outlet Alfredton",
@@ -86119,70 +86615,6 @@
     ],
     "certificateId": "6e377493-accf-ed11-a7c7-00224818a490",
     "delistedAt": "2026-12-05T01:37:28.050Z"
-  },
-  {
-    "organisationName": "HPS Pharmacies Gold Coast",
-    "tradingName": null,
-    "certificateNumber": "6512",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SOUTHPORT",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-09-04T00:00:00",
-    "expiryDate": "2026-12-04T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "df92b344-accf-ed11-a7c7-00224818ac1c",
-    "delistedAt": "2026-12-03T20:07:07.048Z"
-  },
-  {
-    "organisationName": "Balwyn Pharmacy and Post Office",
-    "tradingName": null,
-    "certificateNumber": "299",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BALWYN NORTH",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-09-03T00:00:00",
-    "expiryDate": "2026-12-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "1556240d-adcf-ed11-a7c7-00224818a490",
-    "delistedAt": "2026-12-02T15:31:19.154Z"
-  },
-  {
-    "organisationName": "Bankstown Central Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "3876",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "BANKSTOWN",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-09-03T00:00:00",
-    "expiryDate": "2026-12-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "771846e7-adcf-ed11-a7c7-00224818ac1c",
-    "delistedAt": "2026-12-02T15:31:19.155Z"
-  },
-  {
-    "organisationName": "Chemist Warehouse Airport West",
-    "tradingName": null,
-    "certificateNumber": "2818",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "AIRPORT WEST",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-09-03T00:00:00",
-    "expiryDate": "2026-12-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "8e797993-aecf-ed11-a7c7-00224818a1d1",
-    "delistedAt": "2026-12-02T15:31:19.155Z"
   },
   {
     "organisationName": "Amcal Doncaster",
@@ -86742,22 +87174,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "3b230f98-b3cf-ed11-a7c7-00224818a1d1",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
-    "organisationName": "Ramsay Pharmacy St George Private Hospital",
-    "tradingName": null,
-    "certificateNumber": "471",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "KOGARAH",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-09-02T00:00:00",
-    "expiryDate": "2026-12-02T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "de057322-b1cf-ed11-a7c7-00224818a490",
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
