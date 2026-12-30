@@ -15630,6 +15630,21 @@
     "certificateId": "28980bf8-8bf7-4eb6-8c7c-308db6e50289"
   },
   {
+    "organisationName": "Chemist Warehouse Cranbourne Springhill Shopping Centre",
+    "tradingName": null,
+    "certificateNumber": "6181",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "CRANBOURNE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-30T00:00:00",
+    "expiryDate": "2029-12-30T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "b236ecc5-bce8-4edb-927d-bf590a7bc3ad"
+  },
+  {
     "organisationName": "Chemist Warehouse Crestmead",
     "tradingName": null,
     "certificateNumber": "6203",
@@ -34065,6 +34080,21 @@
     "certificateId": "9df10b56-b3cf-ed11-a7c7-00224818a1d1"
   },
   {
+    "organisationName": "Good Price Pharmacy Warehouse Gympie",
+    "tradingName": null,
+    "certificateNumber": "4454",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GYMPIE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-30T00:00:00",
+    "expiryDate": "2029-12-30T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5bf99e18-4c49-4bd4-8a86-61482edcd691"
+  },
+  {
     "organisationName": "Good Price Pharmacy Warehouse Hillcrest",
     "tradingName": null,
     "certificateNumber": "1963",
@@ -35458,6 +35488,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "2b55dd99-b47f-477b-a747-c0f9a0a83948"
+  },
+  {
+    "organisationName": "Gympie Friendly Society Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "1935",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GYMPIE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-30T00:00:00",
+    "expiryDate": "2029-12-30T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "84437574-50ce-4e8a-8f63-3c8eb4e926e5"
   },
   {
     "organisationName": "Hacienda Wizard Pharmacy",
@@ -54975,6 +55020,21 @@
     "certificateId": "5fbac405-accf-ed11-a7c7-00224818a1d1"
   },
   {
+    "organisationName": "Pharmacy NEO Towerhill",
+    "tradingName": null,
+    "certificateNumber": "135",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "FRANKSTON EAST",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-30T00:00:00",
+    "expiryDate": "2029-12-30T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "0ba77e3e-cae6-4f78-8c83-8949dd1fa067"
+  },
+  {
     "organisationName": "Pharmacy Now",
     "tradingName": null,
     "certificateNumber": "2581",
@@ -63193,21 +63253,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "88f4555b-b4cf-ed11-a7c7-00224818ac1c"
-  },
-  {
-    "organisationName": "Ramsay Pharmacy Gympie Marketplace",
-    "tradingName": null,
-    "certificateNumber": "3581",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "GYMPIE",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-01T00:00:00",
-    "expiryDate": "2026-12-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "dfb2a707-1343-451b-890e-c2fee2fee45b"
   },
   {
     "organisationName": "Ramsay Pharmacy Gympie Southside",
@@ -85305,6 +85350,22 @@
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
   },
   {
+    "organisationName": "Ramsay Pharmacy Gympie Marketplace",
+    "tradingName": null,
+    "certificateNumber": "3581",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GYMPIE",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-01T00:00:00",
+    "expiryDate": "2026-12-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "dfb2a707-1343-451b-890e-c2fee2fee45b",
+    "delistedAt": "2026-12-30T00:11:15.285Z"
+  },
+  {
     "organisationName": "Beldon Amcal Chemist",
     "tradingName": null,
     "certificateNumber": "2000",
@@ -85814,22 +85875,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "9bf60c5e-69b9-4e0e-b160-852e67bb134d",
-    "delistedAt": "2026-12-22T23:43:40.662Z"
-  },
-  {
-    "organisationName": "Good Price Pharmacy Warehouse Gympie",
-    "tradingName": null,
-    "certificateNumber": "4454",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "GYMPIE",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-01T00:00:00",
-    "expiryDate": "2026-12-30T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "5bf99e18-4c49-4bd4-8a86-61482edcd691",
     "delistedAt": "2026-12-22T23:43:40.662Z"
   },
   {
@@ -86729,22 +86774,6 @@
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
-    "organisationName": "Chemist Warehouse Cranbourne Springhill Shopping Centre",
-    "tradingName": null,
-    "certificateNumber": "6181",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "CRANBOURNE",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-02T00:00:00",
-    "expiryDate": "2026-12-30T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "b236ecc5-bce8-4edb-927d-bf590a7bc3ad",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
     "organisationName": "Chemist Warehouse Currumbin Waters",
     "tradingName": null,
     "certificateNumber": "2747",
@@ -86886,22 +86915,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "4a0d3d12-b2cf-ed11-a7c7-00224818a1d1",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
-    "organisationName": "Gympie Friendly Society Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "1935",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "GYMPIE",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-02T00:00:00",
-    "expiryDate": "2026-12-30T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "84437574-50ce-4e8a-8f63-3c8eb4e926e5",
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
@@ -87078,22 +87091,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "c88d182f-3187-4d8c-82d4-d59c2edbff80",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
-    "organisationName": "Pharmacy NEO Towerhill",
-    "tradingName": null,
-    "certificateNumber": "135",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "FRANKSTON EAST",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-01T00:00:00",
-    "expiryDate": "2026-12-30T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "0ba77e3e-cae6-4f78-8c83-8949dd1fa067",
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
