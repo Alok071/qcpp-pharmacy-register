@@ -7740,6 +7740,21 @@
     "certificateId": "ac1f1fc7-afcf-ed11-a7c7-6045bd3d5090"
   },
   {
+    "organisationName": "Blues Point Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5732",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MCMAHONS POINT",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-31T00:00:00",
+    "expiryDate": "2029-12-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "199cb7ab-0fcd-4168-acb5-9c986bb99549"
+  },
+  {
     "organisationName": "Bluewater Pharmacy",
     "tradingName": null,
     "certificateNumber": "889",
@@ -11593,6 +11608,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "f08874d8-8f32-4e22-973f-77f93964b959"
+  },
+  {
+    "organisationName": "Centennial Plaza Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "4329",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "SYDNEY",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-31T00:00:00",
+    "expiryDate": "2029-12-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "181a99b1-b520-4a87-8d96-fec479f0f292"
   },
   {
     "organisationName": "Centercare Pharmacy",
@@ -21808,6 +21838,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "5619be90-1dd9-433e-94f1-ef45b50398d4"
+  },
+  {
+    "organisationName": "Chemmax Doncaster East",
+    "tradingName": null,
+    "certificateNumber": "1328",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "DONCASTER EAST",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-31T00:00:00",
+    "expiryDate": "2029-12-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "f71e5202-b1cf-ed11-a7c7-6045bd3d5090"
   },
   {
     "organisationName": "ChemMax Pinewood Compounding Chemist",
@@ -46665,6 +46710,21 @@
     "certificateId": "a7960afd-3f33-42c5-8867-169a16c4cc72"
   },
   {
+    "organisationName": "Mitcham Road Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "5297",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "MITCHAM",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-31T00:00:00",
+    "expiryDate": "2029-12-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "5891bd6c-2b7c-46b2-a30e-ad435e4b5f48"
+  },
+  {
     "organisationName": "Mitchell & O'Hara Pharmacy",
     "tradingName": null,
     "certificateNumber": "2420",
@@ -63253,6 +63313,21 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "88f4555b-b4cf-ed11-a7c7-00224818ac1c"
+  },
+  {
+    "organisationName": "Ramsay Pharmacy Gympie",
+    "tradingName": null,
+    "certificateNumber": "2613",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "GYMPIE",
+    "country": "Australia",
+    "status": "Active",
+    "currentCertificationDate": "2026-12-31T00:00:00",
+    "expiryDate": "2029-12-31T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "3b230f98-b3cf-ed11-a7c7-00224818a1d1"
   },
   {
     "organisationName": "Ramsay Pharmacy Gympie Southside",
@@ -85574,22 +85649,6 @@
     "delistedAt": "2026-12-22T23:43:40.662Z"
   },
   {
-    "organisationName": "Centennial Plaza Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "4329",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "SYDNEY",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-02T00:00:00",
-    "expiryDate": "2027-02-02T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "181a99b1-b520-4a87-8d96-fec479f0f292",
-    "delistedAt": "2026-12-22T23:43:40.662Z"
-  },
-  {
     "organisationName": "Chemist Discount Centre Cardiff",
     "tradingName": null,
     "certificateNumber": "178",
@@ -86710,22 +86769,6 @@
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
-    "organisationName": "Blues Point Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "5732",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MCMAHONS POINT",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-09T00:00:00",
-    "expiryDate": "2026-12-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "199cb7ab-0fcd-4168-acb5-9c986bb99549",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
     "organisationName": "Canning Road Chemist Kalamunda",
     "tradingName": null,
     "certificateNumber": "6744",
@@ -86835,22 +86878,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "a00e7d0c-b3cf-ed11-a7c7-6045bd3d5090",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
-    "organisationName": "Chemmax Doncaster East",
-    "tradingName": null,
-    "certificateNumber": "1328",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "DONCASTER EAST",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-03T00:00:00",
-    "expiryDate": "2026-12-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "f71e5202-b1cf-ed11-a7c7-6045bd3d5090",
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
@@ -86998,22 +87025,6 @@
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
-    "organisationName": "Mitcham Road Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "5297",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "MITCHAM",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-02T00:00:00",
-    "expiryDate": "2026-12-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "5891bd6c-2b7c-46b2-a30e-ad435e4b5f48",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
     "organisationName": "MU Hospital Pharmacy",
     "tradingName": null,
     "certificateNumber": "5736",
@@ -87155,22 +87166,6 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6045b87a-0379-4b3a-a188-f2103a513fee",
-    "delistedAt": "2026-12-01T08:53:26.642Z"
-  },
-  {
-    "organisationName": "Ramsay Pharmacy Gympie",
-    "tradingName": null,
-    "certificateNumber": "2613",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "GYMPIE",
-    "country": "Australia",
-    "status": "Expired",
-    "currentCertificationDate": "2024-10-03T00:00:00",
-    "expiryDate": "2026-12-31T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "3b230f98-b3cf-ed11-a7c7-00224818a1d1",
     "delistedAt": "2026-12-01T08:53:26.642Z"
   },
   {
