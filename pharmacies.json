@@ -35670,21 +35670,6 @@
     "certificateId": "1babeb9f-b5cf-ed11-a7c7-6045bd3d5090"
   },
   {
-    "organisationName": "Halls Creek Pharmacy",
-    "tradingName": null,
-    "certificateNumber": "6533",
-    "certifiedBy": "Pharmacy Guild of Australia",
-    "city": "HALLS CREEK",
-    "country": "Australia",
-    "status": "Active",
-    "currentCertificationDate": "2024-10-04T00:00:00",
-    "expiryDate": "2027-01-03T00:00:00",
-    "scopes": [
-      "QCPP-PGA:AS 85000:2017"
-    ],
-    "certificateId": "8fc66933-0ec4-44bc-9531-66c8f305e696"
-  },
-  {
     "organisationName": "Halls Gap Fair Price Chemist",
     "tradingName": null,
     "certificateNumber": "6344",
@@ -85423,6 +85408,22 @@
       "QCPP-PGA:AS 85000:2017"
     ],
     "certificateId": "6fd3ce19-adcf-ed11-a7c7-00224818a1d1"
+  },
+  {
+    "organisationName": "Halls Creek Pharmacy",
+    "tradingName": null,
+    "certificateNumber": "6533",
+    "certifiedBy": "Pharmacy Guild of Australia",
+    "city": "HALLS CREEK",
+    "country": "Australia",
+    "status": "Expired",
+    "currentCertificationDate": "2024-10-04T00:00:00",
+    "expiryDate": "2027-01-03T00:00:00",
+    "scopes": [
+      "QCPP-PGA:AS 85000:2017"
+    ],
+    "certificateId": "8fc66933-0ec4-44bc-9531-66c8f305e696",
+    "delistedAt": "2027-01-02T00:31:56.278Z"
   },
   {
     "organisationName": "Ramsay Pharmacy Gympie Marketplace",
